@@ -1,1 +1,1 @@
-Footer是什么？
+[chatgpt academic项目自译解报告](https://github.com/binary-husky/chatgpt_academic/wiki/chatgpt-academic%E9%A1%B9%E7%9B%AE%E8%87%AA%E8%AF%91%E8%A7%A3%E6%8A%A5%E5%91%8A)
