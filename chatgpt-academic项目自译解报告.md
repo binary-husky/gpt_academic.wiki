@@ -1,5 +1,5 @@
 # chatgpt-academic项目自译解报告
-（Author补充：以下分析均由本项目调用ChatGPT一键生成，如果有不准确的地方，全怪ChatGPT😄嘿嘿）
+（Author补充：以下分析均由本项目调用ChatGPT一键生成，如果有不准确的地方，全怪ChatGPT😄）
 
 | 文件名 | 功能 |
 |--------|--------|
