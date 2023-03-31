@@ -3,7 +3,6 @@
 
 | 文件名 | 功能 |
 |--------|--------|
-| functional_crazy.py | 实现高级功能函数模板和其他一些辅助功能函数 |
 | main.py | 程序的主要入口，负责程序的启动和UI的展示 |
 | functional.py | 定义各种功能按钮的颜色和响应函数 |
 | show_math.py | 解析LaTeX文本，将其转换为Markdown格式 |
@@ -12,7 +11,8 @@
 | config_private.py | 配置程序的API密钥和其他私有信息 |
 | config.py | 配置OpenAI的API参数和程序的其他属性 |
 | theme.py | 设置程序主题样式 |
-| toolbox.py | 存放一些辅助函数供程序使用 |
+| toolbox.py | 存放一些辅助工具函数供程序使用 |
+| functional_crazy.py | 实现高级功能函数模板和其他一些辅助功能函数 |
 | crazy_functions/生成函数注释.py | 生成Python文件中所有函数的注释 |
 | crazy_functions/读文章写摘要.py | 解析文章文本，生成中英文摘要 |
 | crazy_functions/代码重写为全英文_多线程.py | 将中文代码内容转化为英文 |
