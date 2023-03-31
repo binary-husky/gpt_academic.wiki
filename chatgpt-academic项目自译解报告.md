@@ -4,7 +4,7 @@
 | 文件名 | 功能 |
 |--------|--------|
 | main.py | 程序的主要入口，负责程序的启动和UI的展示 |
-| functional.py | 定义各种功能按钮的颜色和响应函数 |
+| functional.py | 定义各种基础的自定义功能，支持热修改 |
 | show_math.py | 解析LaTeX文本，将其转换为Markdown格式 |
 | predict.py | 基础的对话功能，用于与chatGPT进行交互 |
 | check_proxy.py | 检查代理设置的正确性 |
@@ -12,7 +12,7 @@
 | config.py | 配置OpenAI的API参数和程序的其他属性 |
 | theme.py | 设置程序主题样式 |
 | toolbox.py | 存放一些辅助工具函数供程序使用 |
-| functional_crazy.py | 实现高级功能函数模板和其他一些辅助功能函数 |
+| functional_crazy.py | 实现高级功能函数模板和其他一些辅助功能函数，将支持热修改 |
 | crazy_functions/生成函数注释.py | 生成Python文件中所有函数的注释 |
 | crazy_functions/读文章写摘要.py | 解析文章文本，生成中英文摘要 |
 | crazy_functions/代码重写为全英文_多线程.py | 将中文代码内容转化为英文 |
