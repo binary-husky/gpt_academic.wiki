@@ -1,4 +1,6 @@
+# Python环境配置方法
 
+详情请见[README.md](https://github.com/binary-husky/chatgpt_academic/blob/master/README.md)
 
 # 常见问题
 
