@@ -15,7 +15,6 @@
 | .\config.py                                                  | 配置文件，存储程序的基本设置。                               |
 | .\config_private.py                                          | 存储代理网络地址的文件。                                     |
 | .\core_functional.py                                         | 主要的程序逻辑，包括聊天机器人和文件处理。                  |
-| .\cradle.py                                                  | 程序入口，初始化程序和启动 Web 服务。                        |
 | .\crazy_functional.py                                        | 辅助程序功能，包括PDF文档处理、代码处理、函数注释生成等。  |
 | .\main.py                                                    | 包含聊天机器人的具体实现。                                   |
 | .\show_math.py                                               | 处理 LaTeX 公式的函数。                                      |
