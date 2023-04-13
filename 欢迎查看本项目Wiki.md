@@ -23,10 +23,10 @@ https://github.com/binary-husky/chatgpt_academic/issues/170
 
 ## 6 Gradio
 ### 关于反病毒盯上gradio
-是gradio的公网访问功能调用了frp，和本项目没关系！
+是gradio的公网访问功能调用了frp，和本项目没关系
 https://github.com/gradio-app/gradio/issues/3230
 
-另外说句公道话，报毒的frp是star 60k+的著名项目，同样开源，包括笔者在内的很多人都在用，完全不必有顾虑
+报毒的frp是star 60k+的著名项目，同样开源，包括笔者在内的很多人都在用，笔者每台电脑都会装
 https://github.com/fatedier/frp
 
 ### check网络成功，但运行出现Could not create share link
