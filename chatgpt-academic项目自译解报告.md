@@ -1,4 +1,4 @@
-# chatgpt-academic项目自译解报告
+# chatgpt-academic项目自译解报告 (Chinese + English)
 （Author补充：以下分析均由本项目调用ChatGPT一键生成，如果有不准确的地方，全怪GPT😄）
 
 
