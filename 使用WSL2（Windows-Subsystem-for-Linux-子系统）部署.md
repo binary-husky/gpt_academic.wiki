@@ -1,3 +1,5 @@
+# 方法一
+
 选择这种方式默认您已经具备一定基本知识，因此不再赘述多余步骤。如果不是这样，您可以从[这里](https://learn.microsoft.com/zh-cn/windows/wsl/about)或GPT处获取更多关于子系统的信息。
 
 WSL2可以配置使用Windows侧的代理上网，前置步骤可以参考[这里](https://www.cnblogs.com/tuilk/p/16287472.html)
@@ -11,3 +13,8 @@ ip_proxy = subprocess.run(
 proxies = { "http": ip_proxy + ":51837", "https": ip_proxy + ":51837", } # 请自行修改
 ```
 在启动main.py后，可以在windows浏览器中访问服务。至此测试、使用与上面其他方法无异。 
+
+
+# 方法二
+
+https://github.com/binary-husky/gpt_academic/issues/874
