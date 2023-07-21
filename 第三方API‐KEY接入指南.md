@@ -14,7 +14,7 @@ LLM_MODEL = "gpt-3.5-turbo"
 API_KEY = 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.yyyy.zzzz/v1/chat/completions"}
 LLM_MODEL = "gpt-3.5-turbo"
-API_KEY_DETECTION = False
+CUSTOM_API_KEY_PATTERN = "用于匹配异形APIKEY的正则表达式"
 ```
 
 ## 第三方接入方法1
