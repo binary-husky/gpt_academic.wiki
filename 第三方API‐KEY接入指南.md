@@ -6,13 +6,16 @@
 > 注意！
 
 ## 【如果api-key符合官方格式或azure格式】
-解释：apikey满足格式 `sk-123456789xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx123456789` 即可
+解释：apikey满足openai或者azure官方格式
 
 ```
 LLM_MODEL = "gpt-3.5-turbo"
 
-API_KEY = 'sk-123456789xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx123456789'
+API_KEY = 'sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.yyyy.zzzz/v1/chat/completions"}
+
+# 极少数情况下，openai的官方KEY需要伴随组织编码（格式如org-xxxxxxxxxxxxxxxxxxxxxxxx）使用
+API_ORG = ""
 ```
 
 ## 【如果api-key不符合官方格式】
