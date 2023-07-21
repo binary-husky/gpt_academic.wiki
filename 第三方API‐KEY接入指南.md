@@ -17,16 +17,24 @@ LLM_MODEL = "gpt-3.5-turbo"
 CUSTOM_API_KEY_PATTERN = "用于匹配异形APIKEY的正则表达式"
 ```
 
-## 第三方接入方法1
+## 例子1. API2D
 
+```
+LLM_MODEL = "gpt-3.5-turbo" # 可选 ↓↓↓
+API_KEY = 'fk195831-IaP9Pa3WaaCMUIbQwVX6MaSiyawqybyS'
+CUSTOM_API_KEY_PATTERN = "fk[a-zA-Z0-9]{6}-[a-zA-Z0-9]{32}$"
+API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://openai.api2d.net/v1/chat/completions"}
+```
 
-## 第三方接入方法2
+## 例子2. 
 
+请第三方提交示例
 
-## 第三方接入方法3
+## 例子3. 
 
+请第三方提交示例
 
-## 第三方接入方法4
+## 例子4. 
 
-
+请第三方提交示例
 
