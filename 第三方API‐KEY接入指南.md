@@ -1,3 +1,5 @@
+**高危设置! 常规情况下不要修改! 通过修改以下设置，您将把您的API-KEY和对话隐私完全暴露给您设定的中间人！**
+
 ## 【如果api-key符合官方格式或azure格式】
 解释：apikey满足格式 `sk-123456789xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx123456789` 即可
 
@@ -15,8 +17,8 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.y
 LLM_MODEL = "gpt-3.5-turbo"
 
 API_KEY = 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
-API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.yyyy.zzzz/v1/chat/completions"}
 CUSTOM_API_KEY_PATTERN = "用于匹配异形APIKEY的正则表达式"
+API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.yyyy.zzzz/v1/chat/completions"}
 ```
 
 ## 例子1. 第三方接口（API2D）
