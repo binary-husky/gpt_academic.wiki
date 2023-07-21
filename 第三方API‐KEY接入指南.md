@@ -1,4 +1,4 @@
-## 如果api-key符合官方格式或azure格式
+## 【如果api-key符合官方格式或azure格式】
 解释：apikey满足格式 `sk-123456789xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx123456789` 即可
 
 ```
@@ -7,7 +7,7 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.y
 LLM_MODEL = "gpt-3.5-turbo"
 ```
 
-## api-key不符合官方格式
+## 【如果api-key不符合官方格式】
 解释：apikey不满足官方格式或azure格式
 
 ```
