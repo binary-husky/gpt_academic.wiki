@@ -39,9 +39,26 @@ CUSTOM_API_KEY_PATTERN = "fk[a-zA-Z0-9]{6}-[a-zA-Z0-9]{32}$"
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://openai.api2d.net/v1/chat/completions"}
 ```
 
-## 例子2. 
+## 特殊例子2. 
 
-请第三方提交示例
+接入ChatGPT-to-API （需要将模型切换到chatgpt_website）
+```
+API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "http://127.0.0.1:18080/v1/chat/completions"}
+LLM_MODEL = "chatgpt_website"
+```
+
+P.S.ChatGPT-to-API 的运行方法如下
+```
+$ git clone https://github.com/acheong08/ChatGPT-to-API.git && cd ChatGPT-to-API && go build
+# Create the following configuration files and adjust their content according to your environment:
+$ cat accounts.txt 
+username:password
+$ cat proxies.txt 
+socks5://127.0.0.1:18890
+$ SERVER_PORT=18080 ./freechatgpt
+```
+
+
 
 ## 例子3. 
 
