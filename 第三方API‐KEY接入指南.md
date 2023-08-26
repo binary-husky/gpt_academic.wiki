@@ -5,6 +5,8 @@
 >
 > 注意！
 
+# 格式解释
+
 ## 【如果api-key符合官方格式或azure格式】
 解释：apikey满足openai或者azure官方格式
 
@@ -29,6 +31,8 @@ CUSTOM_API_KEY_PATTERN = "用于匹配异形APIKEY的正则表达式"
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.yyyy.zzzz/v1/chat/completions"}
 ```
 
+# 举例
+
 ## 例子1. 第三方接口（API2D）
 
 ```
@@ -39,7 +43,7 @@ CUSTOM_API_KEY_PATTERN = "fk[a-zA-Z0-9]{6}-[a-zA-Z0-9]{32}$"
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://openai.api2d.net/v1/chat/completions"}
 ```
 
-## 特殊例子2. 
+## 特殊例子2. ChatGPT-to-API
 
 接入ChatGPT-to-API （需要将模型切换到chatgpt_website）
 ```
