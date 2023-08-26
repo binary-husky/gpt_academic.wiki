@@ -43,7 +43,7 @@ CUSTOM_API_KEY_PATTERN = "fk[a-zA-Z0-9]{6}-[a-zA-Z0-9]{32}$"
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://openai.api2d.net/v1/chat/completions"}
 ```
 
-## 特殊例子2. ChatGPT-to-API
+## 特例2. ChatGPT-to-API
 
 接入ChatGPT-to-API （需要将模型切换到chatgpt_website）
 ```
