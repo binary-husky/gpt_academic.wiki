@@ -47,11 +47,12 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://openai
 
 接入ChatGPT-to-API （需要将模型切换到chatgpt_website）
 ```
-API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "http://127.0.0.1:18080/v1/chat/completions"}
 LLM_MODEL = "chatgpt_website"
+
+API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "http://127.0.0.1:18080/v1/chat/completions"}
 ```
 
-P.S.ChatGPT-to-API 的运行方法如下
+P.S. ChatGPT-to-API 的运行方法如下
 ```
 $ git clone https://github.com/acheong08/ChatGPT-to-API.git && cd ChatGPT-to-API && go build
 # Create the following configuration files and adjust their content according to your environment:
