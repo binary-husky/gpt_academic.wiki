@@ -3,379 +3,748 @@
 
 
 | 文件名 | 功能描述 |
-| ------ | ------ |
-| check_proxy.py | 检查代理有效性及地理位置 |
-| colorful.py | 控制台打印彩色文字 |
-| config.py | 配置和参数设置 |
-| config_private.py | 私人配置和参数设置 |
-| core_functional.py | 核心函数和参数设置 |
-| crazy_functional.py | 高级功能插件集合 |
-| main.py | 一个 Chatbot 程序，提供各种学术翻译、文本处理和其他查询服务 |
-| multi_language.py | 识别和翻译不同语言 |
-| theme.py | 自定义 gradio 应用程序主题 |
-| toolbox.py | 工具类库，用于协助实现各种功能 |
-| crazy_functions\crazy_functions_test.py | 测试 crazy_functions 中的各种函数 |
-| crazy_functions\crazy_utils.py | 工具函数，用于字符串处理、异常检测、Markdown 格式转换等 |
-| crazy_functions\Latex全文润色.py | 对整个 Latex 项目进行润色和纠错 |
-| crazy_functions\Latex全文翻译.py | 对整个 Latex 项目进行翻译 |
-| crazy_functions\__init__.py | 模块初始化文件，标识 `crazy_functions` 是一个包 |
-| crazy_functions\下载arxiv论文翻译摘要.py | 下载 `arxiv` 论文的 PDF 文件，并提取摘要和翻译 |
-| crazy_functions\代码重写为全英文_多线程.py | 将Python源代码文件中的中文内容转化为英文 |
-| crazy_functions\图片生成.py | 根据激励文本使用GPT模型生成相应的图像 |
-| crazy_functions\对话历史存档.py | 将每次对话记录写入Markdown格式的文件中 |
-| crazy_functions\总结word文档.py | 对输入的word文档进行摘要生成 |
-| crazy_functions\总结音视频.py | 对输入的音视频文件进行摘要生成 |
-| crazy_functions\批量Markdown翻译.py | 将指定目录下的Markdown文件进行中英文翻译 |
-| crazy_functions\批量总结PDF文档.py | 对PDF文件进行切割和摘要生成 |
-| crazy_functions\批量总结PDF文档pdfminer.py | 对PDF文件进行文本内容的提取和摘要生成 |
-| crazy_functions\批量翻译PDF文档_多线程.py | 将指定目录下的PDF文件进行中英文翻译 |
-| crazy_functions\理解PDF文档内容.py | 对PDF文件进行摘要生成和问题解答 |
-| crazy_functions\生成函数注释.py | 自动生成Python函数的注释 |
-| crazy_functions\联网的ChatGPT.py | 使用网络爬虫和ChatGPT模型进行聊天回答 |
-| crazy_functions\解析JupyterNotebook.py | 对Jupyter Notebook进行代码解析 |
-| crazy_functions\解析项目源代码.py | 对指定编程语言的源代码进行解析 |
-| crazy_functions\询问多个大语言模型.py | 使用多个大语言模型对输入进行处理和回复 |
-| crazy_functions\读文章写摘要.py | 对论文进行解析和全文摘要生成 |
-| crazy_functions\谷歌检索小助手.py | 提供谷歌学术搜索页面中相关文章的元数据信息。 |
-| crazy_functions\高级功能函数模板.py | 使用Unsplash API发送相关图片以回复用户的输入。 |
-| request_llm\bridge_all.py | 基于不同LLM模型进行对话。 |
-| request_llm\bridge_chatglm.py | 使用ChatGLM模型生成回复，支持单线程和多线程方式。 |
-| request_llm\bridge_chatgpt.py | 基于GPT模型完成对话。 |
-| request_llm\bridge_jittorllms_llama.py | 使用JittorLLMs模型完成对话，支持单线程和多线程方式。 |
-| request_llm\bridge_jittorllms_pangualpha.py | 使用JittorLLMs模型完成对话，基于多进程和多线程方式。 |
-| request_llm\bridge_jittorllms_rwkv.py | 使用JittorLLMs模型完成聊天功能，提供包括历史信息、参数调节等在内的多个功能选项。 |
-| request_llm\bridge_moss.py | 加载Moss模型完成对话功能。 |
-| request_llm\bridge_newbing.py | 使用Newbing聊天机器人进行对话，支持单线程和多线程方式。 |
-| request_llm\bridge_newbingfree.py | 基于Bing chatbot API实现聊天机器人的文本生成功能。 |
-| request_llm\bridge_stackclaude.py | 基于Slack API实现Claude与用户的交互。 |
-| request_llm\bridge_tgui.py | 通过websocket实现聊天机器人与UI界面交互。 |
-| request_llm\edge_gpt.py | 调用Bing chatbot API提供聊天机器人服务。 |
-| request_llm\edge_gpt_free.py | 实现聊天机器人API，采用aiohttp和httpx工具库。 |
-| request_llm\test_llms.py | 对llm模型进行单元测试。 |
-
-## 接下来请你逐文件分析下面的工程[0/48] 请对下面的程序文件做一个概述: check_proxy.py
-
-这个文件主要包含了五个函数：
-
-1. `check_proxy`：用于检查代理的有效性及地理位置，输出代理配置和所在地信息。
-
-2. `backup_and_download`：用于备份当前版本并下载新版本。
-
-3. `patch_and_restart`：用于覆盖更新当前版本并重新启动程序。
-
-4. `get_current_version`：用于获取当前程序的版本号。
-
-5. `auto_update`：用于自动检查新版本并提示用户更新。如果用户选择更新，则备份并下载新版本，覆盖更新当前版本并重新启动程序。如果更新失败，则输出错误信息，并不会向用户进行任何提示。
-
-还有一个没有函数名的语句`os.environ['no_proxy'] = '*'`，用于设置环境变量，避免代理网络产生意外污染。
-
-此外，该文件导入了以下三个模块/函数：
-
-- `requests`
-- `shutil`
-- `os`
-
-## [1/48] 请对下面的程序文件做一个概述: colorful.py
-
-该文件是一个Python脚本，用于在控制台中打印彩色文字。该文件包含了一些函数，用于以不同颜色打印文本。其中，红色、绿色、黄色、蓝色、紫色、靛色分别以函数 print红、print绿、print黄、print蓝、print紫、print靛 的形式定义；亮红色、亮绿色、亮黄色、亮蓝色、亮紫色、亮靛色分别以 print亮红、print亮绿、print亮黄、print亮蓝、print亮紫、print亮靛 的形式定义。它们使用 ANSI Escape Code 将彩色输出从控制台突出显示。如果运行在 Linux 操作系统上，文件所执行的操作被留空；否则，该文件导入了 colorama 库并调用 init() 函数进行初始化。最后，通过一系列条件语句，该文件通过将所有彩色输出函数的名称重新赋值为 print 函数的名称来避免输出文件的颜色问题。
-
-## [2/48] 请对下面的程序文件做一个概述: config.py
-
-这个程序文件是用来配置和参数设置的。它包含了许多设置，如API key，使用代理，线程数，默认模型，超时时间等等。此外，它还包含了一些高级功能，如URL重定向等。这些设置将会影响到程序的行为和性能。
-
-## [3/48] 请对下面的程序文件做一个概述: config_private.py
-
-这个程序文件是一个Python脚本，文件名为config_private.py。其中包含以下变量的赋值：
-
-1. API_KEY：API密钥。
-2. USE_PROXY：是否应用代理。
-3. proxies：如果使用代理，则设置代理网络的协议(socks5/http)、地址(localhost)和端口(11284)。
-4. DEFAULT_WORKER_NUM：默认的工作线程数量。
-5. SLACK_CLAUDE_BOT_ID：Slack机器人ID。
-6. SLACK_CLAUDE_USER_TOKEN：Slack用户令牌。
-
-## [4/48] 请对下面的程序文件做一个概述: core_functional.py
-
-这是一个名为core_functional.py的源代码文件，该文件定义了一个名为get_core_functions()的函数，该函数返回一个字典，该字典包含了各种学术翻译润色任务的说明和相关参数，如颜色、前缀、后缀等。这些任务包括英语学术润色、中文学术润色、查找语法错误、中译英、学术中英互译、英译中、找图片和参考文献转Bib。其中，一些任务还定义了预处理函数用于处理任务的输入文本。
-
-## [5/48] 请对下面的程序文件做一个概述: crazy_functional.py
-
-此程序文件（crazy_functional.py）是一个函数插件集合，包含了多个函数插件的定义和调用。这些函数插件旨在提供一些高级功能，如解析项目源代码、批量翻译PDF文档和Latex全文润色等。其中一些插件还支持热更新功能，不需要重启程序即可生效。文件中的函数插件按照功能进行了分类（第一组和第二组），并且有不同的调用方式（作为按钮或下拉菜单）。
-
-## [6/48] 请对下面的程序文件做一个概述: main.py
-
-这是一个Python程序文件，文件名为main.py。该程序包含一个名为main的函数，程序会自动运行该函数。程序要求已经安装了gradio、os等模块，会根据配置文件加载代理、model、API Key等信息。程序提供了Chatbot功能，实现了一个对话界面，用户可以输入问题，然后Chatbot可以回答问题或者提供相关功能。程序还包含了基础功能区、函数插件区、更换模型 & SysPrompt & 交互界面布局、备选输入区，用户可以在这些区域选择功能和插件进行使用。程序中还包含了一些辅助模块，如logging等。
-
-## [7/48] 请对下面的程序文件做一个概述: multi_language.py
-
-该文件multi_language.py是用于将项目翻译成不同语言的程序。它包含了以下函数和变量：lru_file_cache、contains_chinese、split_list、map_to_json、read_map_from_json、advanced_split、trans、trans_json、step_1_core_key_translate、CACHE_FOLDER、blacklist、LANG、TransPrompt、cached_translation等。注释和文档字符串提供了有关程序的说明，例如如何使用该程序，如何修改“LANG”和“TransPrompt”变量等。
-
-## [8/48] 请对下面的程序文件做一个概述: theme.py
-
-这是一个Python源代码文件，文件名为theme.py。此文件中定义了一个函数adjust_theme，其功能是自定义gradio应用程序的主题，包括调整颜色、字体、阴影等。如果允许，则添加一个看板娘。此文件还包括变量advanced_css，其中包含一些CSS样式，用于高亮显示代码和自定义聊天框样式。此文件还导入了get_conf函数和gradio库。
-
-## [9/48] 请对下面的程序文件做一个概述: toolbox.py
-
-toolbox.py是一个工具类库，其中主要包含了一些函数装饰器和小工具函数，用于协助实现聊天机器人所需的各种功能，包括文本处理、功能插件加载、异常检测、Markdown格式转换，文件读写等等。此外，该库还包含一些依赖、参数配置等信息。该库易于理解和维护。
-
-## [10/48] 请对下面的程序文件做一个概述: crazy_functions\crazy_functions_test.py
-
-这个文件是一个Python测试模块，用于测试crazy_functions中的各种函数插件。这些函数包括：解析Python项目源代码、解析Cpp项目源代码、Latex全文润色、Markdown中译英、批量翻译PDF文档、谷歌检索小助手、总结word文档、下载arxiv论文并翻译摘要、联网回答问题、和解析Jupyter Notebooks。对于每个函数插件，都有一个对应的测试函数来进行测试。
-
-## [11/48] 请对下面的程序文件做一个概述: crazy_functions\crazy_utils.py
-
-这个Python文件中包括了两个函数：
-
-1. `input_clipping`: 该函数用于裁剪输入文本长度，使其不超过一定的限制。
-2. `request_gpt_model_in_new_thread_with_ui_alive`: 该函数用于请求 GPT 模型并保持用户界面的响应，支持多线程和实时更新用户界面。
-
-这两个函数都依赖于从 `toolbox` 和 `request_llm` 中导入的一些工具函数。函数的输入和输出有详细的描述文档。
-
-## [12/48] 请对下面的程序文件做一个概述: crazy_functions\Latex全文润色.py
-
-这是一个Python程序文件，文件名为crazy_functions\Latex全文润色.py。文件包含了一个PaperFileGroup类和三个函数Latex英文润色，Latex中文润色和Latex英文纠错。程序使用了字符串处理、正则表达式、文件读写、多线程等技术，主要作用是对整个Latex项目进行润色和纠错。其中润色和纠错涉及到了对文本的语法、清晰度和整体可读性等方面的提升。此外，该程序还参考了第三方库，并封装了一些工具函数。
-
-## [13/48] 请对下面的程序文件做一个概述: crazy_functions\Latex全文翻译.py
-
-这个文件包含两个函数 `Latex英译中` 和 `Latex中译英`，它们都会对整个Latex项目进行翻译。这个文件还包含一个类 `PaperFileGroup`，它拥有一个方法 `run_file_split`，用于把长文本文件分成多个短文件。其中使用了工具库 `toolbox` 中的一些函数和从 `request_llm` 中导入了 `model_info`。接下来的函数把文件读取进来，把它们的注释删除，进行分割，并进行翻译。这个文件还包括了一些异常处理和界面更新的操作。
-
-## [14/48] 请对下面的程序文件做一个概述: crazy_functions\__init__.py
-
-这是一个Python模块的初始化文件（__init__.py），命名为"crazy_functions"。该模块包含了一些疯狂的函数，但该文件并没有实现这些函数，而是作为一个包（package）来导入其它的Python模块以实现这些函数。在该文件中，没有定义任何类或函数，它唯一的作用就是标识"crazy_functions"模块是一个包。
-
-## [15/48] 请对下面的程序文件做一个概述: crazy_functions\下载arxiv论文翻译摘要.py
-
-这是一个 Python 程序文件，文件名为 `下载arxiv论文翻译摘要.py`。程序包含多个函数，其中 `下载arxiv论文并翻译摘要` 函数的作用是下载 `arxiv` 论文的 PDF 文件，提取摘要并使用 GPT 对其进行翻译。其他函数包括用于下载 `arxiv` 论文的 `download_arxiv_` 函数和用于获取文章信息的 `get_name` 函数，其中涉及使用第三方库如 requests, BeautifulSoup 等。该文件还包含一些用于调试和存储文件的代码段。
-
-## [16/48] 请对下面的程序文件做一个概述: crazy_functions\代码重写为全英文_多线程.py
-
-该程序文件是一个多线程程序，主要功能是将指定目录下的所有Python代码文件中的中文内容转化为英文，并将转化后的代码存储到一个新的文件中。其中，程序使用了GPT-3等技术进行中文-英文的转化，同时也进行了一些Token限制下的处理，以防止程序发生错误。程序在执行过程中还会输出一些提示信息，并将所有转化过的代码文件存储到指定目录下。在程序执行结束后，还会生成一个任务执行报告，记录程序运行的详细信息。
-
-## [17/48] 请对下面的程序文件做一个概述: crazy_functions\图片生成.py
-
-该程序文件提供了一个用于生成图像的函数`图片生成`。函数实现的过程中，会调用`gen_image`函数来生成图像，并返回图像生成的网址和本地文件地址。函数有多个参数，包括`prompt`(激励文本)、`llm_kwargs`(GPT模型的参数)、`plugin_kwargs`(插件模型的参数)等。函数核心代码使用了`requests`库向OpenAI API请求图像，并做了简单的处理和保存。函数还更新了交互界面，清空聊天历史并显示正在生成图像的消息和最终的图像网址和预览。
-
-## [18/48] 请对下面的程序文件做一个概述: crazy_functions\对话历史存档.py
-
-这个文件是名为crazy_functions\对话历史存档.py的Python程序文件，包含了4个函数：
-
-1. write_chat_to_file(chatbot, history=None, file_name=None)：用来将对话记录以Markdown格式写入文件中，并且生成文件名，如果没指定文件名则用当前时间。写入完成后将文件路径打印出来。
-
-2. gen_file_preview(file_name)：从传入的文件中读取内容，解析出对话历史记录并返回前100个字符，用于文件预览。
-
-3. read_file_to_chat(chatbot, history, file_name)：从传入的文件中读取内容，解析出对话历史记录并更新聊天显示框。
-
-4. 对话历史存档(txt, llm_kwargs, plugin_kwargs, chatbot, history, system_prompt, web_port)：一个主要函数，用于保存当前对话记录并提醒用户。如果用户希望加载历史记录，则调用read_file_to_chat()来更新聊天显示框。如果用户希望删除历史记录，调用删除所有本地对话历史记录()函数完成删除操作。
-
-## [19/48] 请对下面的程序文件做一个概述: crazy_functions\总结word文档.py
-
-该程序文件实现了一个总结Word文档的功能，使用Python的docx库读取docx格式的文件，使用pywin32库读取doc格式的文件。程序会先根据传入的txt参数搜索需要处理的文件，并逐个解析其中的内容，将内容拆分为指定长度的文章片段，然后使用另一个程序文件中的request_gpt_model_in_new_thread_with_ui_alive函数进行中文概述。最后将所有的总结结果写入一个文件中，并在界面上进行展示。
-
-## [20/48] 请对下面的程序文件做一个概述: crazy_functions\总结音视频.py
-
-该程序文件包括两个函数：split_audio_file()和AnalyAudio()，并且导入了一些必要的库并定义了一些工具函数。split_audio_file用于将音频文件分割成多个时长相等的片段，返回一个包含所有切割音频片段文件路径的列表，而AnalyAudio用来分析音频文件，通过调用whisper模型进行音频转文字并使用GPT模型对音频内容进行概述，最终将所有总结结果写入结果文件中。
-
-## [21/48] 请对下面的程序文件做一个概述: crazy_functions\批量Markdown翻译.py
-
-该程序文件名为`批量Markdown翻译.py`，包含了以下功能：读取Markdown文件，将长文本分离开来，将Markdown文件进行翻译（英译中和中译英），整理结果并退出。程序使用了多线程以提高效率。程序使用了`tiktoken`依赖库，可能需要额外安装。文件中还有一些其他的函数和类，但与文件名所描述的功能无关。
-
-## [22/48] 请对下面的程序文件做一个概述: crazy_functions\批量总结PDF文档.py
-
-该文件是一个Python脚本，名为crazy_functions\批量总结PDF文档.py。在导入了一系列库和工具函数后，主要定义了5个函数，其中包括一个错误处理装饰器（@CatchException），用于批量总结PDF文档。该函数主要实现对PDF文档的解析，并调用模型生成中英文摘要。
-
-## [23/48] 请对下面的程序文件做一个概述: crazy_functions\批量总结PDF文档pdfminer.py
-
-该程序文件是一个用于批量总结PDF文档的函数插件，使用了pdfminer插件和BeautifulSoup库来提取PDF文档的文本内容，对每个PDF文件分别进行处理并生成中英文摘要。同时，该程序文件还包括一些辅助工具函数和处理异常的装饰器。
-
-## [24/48] 请对下面的程序文件做一个概述: crazy_functions\批量翻译PDF文档_多线程.py
-
-这个程序文件是一个Python脚本，文件名为“批量翻译PDF文档_多线程.py”。它主要使用了“toolbox”、“request_gpt_model_in_new_thread_with_ui_alive”、“request_gpt_model_multi_threads_with_very_awesome_ui_and_high_efficiency”、“colorful”等Python库和自定义的模块“crazy_utils”的一些函数。程序实现了一个批量翻译PDF文档的功能，可以自动解析PDF文件中的基础信息，递归地切割PDF文件，翻译和处理PDF论文中的所有内容，并生成相应的翻译结果文件（包括md文件和html文件）。功能比较复杂，其中需要调用多个函数和依赖库，涉及到多线程操作和UI更新。文件中有详细的注释和变量命名，代码比较清晰易读。
-
-## [25/48] 请对下面的程序文件做一个概述: crazy_functions\理解PDF文档内容.py
-
-该程序文件实现了一个名为“理解PDF文档内容”的函数，该函数可以为输入的PDF文件提取摘要以及正文各部分的主要内容，并在提取过程中根据上下文关系进行学术性问题解答。该函数依赖于多个辅助函数和第三方库，并在执行过程中针对可能出现的异常进行了处理。
-
-## [26/48] 请对下面的程序文件做一个概述: crazy_functions\生成函数注释.py
-
-该程序文件是一个Python模块文件，文件名为“生成函数注释.py”，定义了两个函数：一个是生成函数注释的主函数“生成函数注释”，另一个是通过装饰器实现异常捕捉的函数“批量生成函数注释”。该程序文件依赖于“toolbox”和本地“crazy_utils”模块，并且在运行时使用了多线程技术和GPT模型来生成注释。函数生成的注释结果使用Markdown表格输出并写入历史记录文件。
-
-## [27/48] 请对下面的程序文件做一个概述: crazy_functions\联网的ChatGPT.py
-
-这是一个名为`联网的ChatGPT.py`的Python程序文件，其中定义了一个函数`连接网络回答问题`。该函数通过爬取搜索引擎的结果和访问网页来综合回答给定的问题，并使用ChatGPT模型完成回答。此外，该文件还包括一些工具函数，例如从网页中抓取文本和使用代理访问网页。
-
-## [28/48] 请对下面的程序文件做一个概述: crazy_functions\解析JupyterNotebook.py
-
-这个程序文件包含了两个函数： `parseNotebook()`和`解析ipynb文件()`，并且引入了一些工具函数和类。`parseNotebook()`函数将Jupyter Notebook文件解析为文本代码块，`解析ipynb文件()`函数则用于解析多个Jupyter Notebook文件，使用`parseNotebook()`解析每个文件和一些其他的处理。函数中使用了多线程处理输入和输出，并且将结果写入到文件中。
-
-## [29/48] 请对下面的程序文件做一个概述: crazy_functions\解析项目源代码.py
-
-这是一个源代码分析的Python代码文件，其中定义了多个函数，包括解析一个Python项目、解析一个C项目、解析一个C项目的头文件和解析一个Java项目等。其中解析源代码新函数是实际处理源代码分析并生成报告的函数。该函数首先会逐个读取传入的源代码文件，生成对应的请求内容，通过多线程发送到chatgpt进行分析。然后将结果写入文件，并进行汇总分析。最后通过调用update_ui函数刷新界面，完整实现了源代码的分析。
-
-## [30/48] 请对下面的程序文件做一个概述: crazy_functions\询问多个大语言模型.py
-
-该程序文件包含两个函数：同时问询()和同时问询_指定模型()，它们的作用是使用多个大语言模型同时对用户输入进行处理，返回对应模型的回复结果。同时问询()会默认使用ChatGPT和ChatGLM两个模型，而同时问询_指定模型()则可以指定要使用的模型。该程序文件还引用了其他的模块和函数库。
-
-## [31/48] 请对下面的程序文件做一个概述: crazy_functions\读文章写摘要.py
-
-这个程序文件是一个Python模块，文件名为crazy_functions\读文章写摘要.py。该模块包含了两个函数，其中主要函数是"读文章写摘要"函数，其实现了解析给定文件夹中的tex文件，对其中每个文件的内容进行摘要生成，并根据各论文片段的摘要，最终生成全文摘要。第二个函数是"解析Paper"函数，用于解析单篇论文文件。其中用到了一些工具函数和库，如update_ui、CatchException、report_execption、write_results_to_file等。
-
-## [32/48] 请对下面的程序文件做一个概述: crazy_functions\谷歌检索小助手.py
-
-该文件是一个Python模块，文件名为“谷歌检索小助手.py”。该模块包含两个函数，一个是“get_meta_information()”，用于从提供的网址中分析出所有相关的学术文献的元数据信息；另一个是“谷歌检索小助手()”，是主函数，用于分析用户提供的谷歌学术搜索页面中出现的文章，并提取相关信息。其中，“谷歌检索小助手()”函数依赖于“get_meta_information()”函数，并调用了其他一些Python模块，如“arxiv”、“math”、“bs4”等。
-
-## [33/48] 请对下面的程序文件做一个概述: crazy_functions\高级功能函数模板.py
-
-该程序文件定义了一个名为高阶功能模板函数的函数，该函数接受多个参数，包括输入的文本、gpt模型参数、插件模型参数、聊天显示框的句柄、聊天历史等，并利用送出请求，使用 Unsplash API 发送相关图片。其中，为了避免输入溢出，函数会在开始时清空历史。函数也有一些 UI 更新的语句。该程序文件还依赖于其他两个模块：CatchException 和 update_ui，以及一个名为 request_gpt_model_in_new_thread_with_ui_alive 的来自 crazy_utils 模块（应该是自定义的工具包）的函数。
-
-## [34/48] 请对下面的程序文件做一个概述: request_llm\bridge_all.py
-
-该文件包含两个函数：predict和predict_no_ui_long_connection，用于基于不同的LLM模型进行对话。该文件还包含一个lazyloadTiktoken类和一个LLM_CATCH_EXCEPTION修饰器函数。其中lazyloadTiktoken类用于懒加载模型的tokenizer，LLM_CATCH_EXCEPTION用于错误处理。整个文件还定义了一些全局变量和模型信息字典，用于引用和配置LLM模型。
-
-## [35/48] 请对下面的程序文件做一个概述: request_llm\bridge_chatglm.py
-
-这是一个Python程序文件，名为`bridge_chatglm.py`，其中定义了一个名为`GetGLMHandle`的类和三个方法：`predict_no_ui_long_connection`、 `predict`和 `stream_chat`。该文件依赖于多个Python库，如`transformers`和`sentencepiece`。该文件实现了一个聊天机器人，使用ChatGLM模型来生成回复，支持单线程和多线程方式。程序启动时需要加载ChatGLM的模型和tokenizer，需要一段时间。在配置文件`config.py`中设置参数会影响模型的内存和显存使用，因此程序可能会导致低配计算机卡死。
-
-## [36/48] 请对下面的程序文件做一个概述: request_llm\bridge_chatgpt.py
-
-该文件为 Python 代码文件，文件名为 request_llm\bridge_chatgpt.py。该代码文件主要提供三个函数：predict、predict_no_ui和 predict_no_ui_long_connection，用于发送至 chatGPT 并等待回复，获取输出。该代码文件还包含一些辅助函数，用于处理连接异常、生成 HTTP 请求等。该文件的代码架构清晰，使用了多个自定义函数和模块。
-
-## [37/48] 请对下面的程序文件做一个概述: request_llm\bridge_jittorllms_llama.py
-
-该代码文件实现了一个聊天机器人，其中使用了 JittorLLMs 模型。主要包括以下几个部分：
-1. GetGLMHandle 类：一个进程类，用于加载 JittorLLMs 模型并接收并处理请求。
-2. predict_no_ui_long_connection 函数：一个多线程方法，用于在后台运行聊天机器人。
-3. predict 函数：一个单线程方法，用于在前端页面上交互式调用聊天机器人，以获取用户输入并返回相应的回复。
-
-这个文件中还有一些辅助函数和全局变量，例如 importlib、time、threading 等。
-
-## [38/48] 请对下面的程序文件做一个概述: request_llm\bridge_jittorllms_pangualpha.py
-
-这个文件是为了实现使用jittorllms（一种机器学习模型）来进行聊天功能的代码。其中包括了模型加载、模型的参数加载、消息的收发等相关操作。其中使用了多进程和多线程来提高性能和效率。代码中还包括了处理依赖关系的函数和预处理函数等。
-
-## [39/48] 请对下面的程序文件做一个概述: request_llm\bridge_jittorllms_rwkv.py
-
-这个文件是一个Python程序，文件名为request_llm\bridge_jittorllms_rwkv.py。它依赖transformers、time、threading、importlib、multiprocessing等库。在文件中，通过定义GetGLMHandle类加载jittorllms模型参数和定义stream_chat方法来实现与jittorllms模型的交互。同时，该文件还定义了predict_no_ui_long_connection和predict方法来处理历史信息、调用jittorllms模型、接收回复信息并输出结果。
-
-## [40/48] 请对下面的程序文件做一个概述: request_llm\bridge_moss.py
-
-该文件为一个Python源代码文件，文件名为 request_llm\bridge_moss.py。代码定义了一个 GetGLMHandle 类和两个函数 predict_no_ui_long_connection 和 predict。
-
-GetGLMHandle 类继承自Process类（多进程），主要功能是启动一个子进程并加载 MOSS 模型参数，通过 Pipe 进行主子进程的通信。该类还定义了 check_dependency、moss_init、run 和 stream_chat 等方法，其中 check_dependency 和 moss_init 是子进程的初始化方法，run 是子进程运行方法，stream_chat 实现了主进程和子进程的交互过程。
-
-函数 predict_no_ui_long_connection 是多线程方法，调用 GetGLMHandle 类加载 MOSS 参数后使用 stream_chat 实现主进程和子进程的交互过程。
-
-函数 predict 是单线程方法，通过调用 update_ui 将交互过程中 MOSS 的回复实时更新到UI（User Interface）中，并执行一个 named function（additional_fn）指定的函数对输入进行预处理。
-
-## [41/48] 请对下面的程序文件做一个概述: request_llm\bridge_newbing.py
-
-这是一个名为`bridge_newbing.py`的程序文件，包含三个部分：
-
-第一部分使用from语句导入了`edge_gpt`模块的`NewbingChatbot`类。
-
-第二部分定义了一个名为`NewBingHandle`的继承自进程类的子类，该类会检查依赖性并启动进程。同时，该部分还定义了一个名为`predict_no_ui_long_connection`的多线程方法和一个名为`predict`的单线程方法，用于与NewBing进行通信。
-
-第三部分定义了一个名为`newbing_handle`的全局变量，并导出了`predict_no_ui_long_connection`和`predict`这两个方法，以供其他程序可以调用。
-
-## [42/48] 请对下面的程序文件做一个概述: request_llm\bridge_newbingfree.py
-
-这个Python文件包含了三部分内容。第一部分是来自edge_gpt_free.py文件的聊天机器人程序。第二部分是子进程Worker，用于调用主体。第三部分提供了两个函数：predict_no_ui_long_connection和predict用于调用NewBing聊天机器人和返回响应。其中predict函数还提供了一些参数用于控制聊天机器人的回复和更新UI界面。
-
-## [43/48] 请对下面的程序文件做一个概述: request_llm\bridge_stackclaude.py
-
-这是一个Python源代码文件，文件名为request_llm\bridge_stackclaude.py。代码分为三个主要部分：
-
-第一部分定义了Slack API Client类，实现Slack消息的发送、接收、循环监听，用于与Slack API进行交互。
-
-第二部分定义了ClaudeHandle类，继承Process类，用于创建子进程Worker，调用主体，实现Claude与用户交互的功能。
-
-第三部分定义了predict_no_ui_long_connection和predict两个函数，主要用于通过调用ClaudeHandle对象的stream_chat方法来获取Claude的回复，并更新ui以显示相关信息。其中predict函数采用单线程方法，而predict_no_ui_long_connection函数使用多线程方法。
-
-## [44/48] 请对下面的程序文件做一个概述: request_llm\bridge_tgui.py
-
-该文件是一个Python代码文件，名为request_llm\bridge_tgui.py。它包含了一些函数用于与chatbot UI交互，并通过WebSocket协议与远程LLM模型通信完成文本生成任务，其中最重要的函数是predict()和predict_no_ui_long_connection()。这个程序还有其他的辅助函数，如random_hash()。整个代码文件在协作的基础上完成了一次修改。
-
-## [45/48] 请对下面的程序文件做一个概述: request_llm\edge_gpt.py
-
-该文件是一个用于调用Bing chatbot API的Python程序，它由多个类和辅助函数构成，可以根据给定的对话连接在对话中提出问题，使用websocket与远程服务通信。程序实现了一个聊天机器人，可以为用户提供人工智能聊天。
-
-## [46/48] 请对下面的程序文件做一个概述: request_llm\edge_gpt_free.py
-
-该代码文件为一个会话API，可通过Chathub发送消息以返回响应。其中使用了 aiohttp 和 httpx 库进行网络请求并发送。代码中包含了一些函数和常量，多数用于生成请求数据或是请求头信息等。同时该代码文件还包含了一个 Conversation 类，调用该类可实现对话交互。
-
-## [47/48] 请对下面的程序文件做一个概述: request_llm\test_llms.py
-
-这个文件是用于对llm模型进行单元测试的Python程序。程序导入一个名为"request_llm.bridge_newbingfree"的模块，然后三次使用该模块中的predict_no_ui_long_connection()函数进行预测，并输出结果。此外，还有一些注释掉的代码段，这些代码段也是关于模型预测的。
-
-## 用一张Markdown表格简要描述以下文件的功能：
-check_proxy.py, colorful.py, config.py, config_private.py, core_functional.py, crazy_functional.py, main.py, multi_language.py, theme.py, toolbox.py, crazy_functions\crazy_functions_test.py, crazy_functions\crazy_utils.py, crazy_functions\Latex全文润色.py, crazy_functions\Latex全文翻译.py, crazy_functions\__init__.py, crazy_functions\下载arxiv论文翻译摘要.py。根据以上分析，用一句话概括程序的整体功能。
-
-| 文件名 | 功能描述 |
-| ------ | ------ |
-| check_proxy.py | 检查代理有效性及地理位置 |
-| colorful.py | 控制台打印彩色文字 |
-| config.py | 配置和参数设置 |
-| config_private.py | 私人配置和参数设置 |
-| core_functional.py | 核心函数和参数设置 |
-| crazy_functional.py | 高级功能插件集合 |
-| main.py | 一个 Chatbot 程序，提供各种学术翻译、文本处理和其他查询服务 |
-| multi_language.py | 识别和翻译不同语言 |
-| theme.py | 自定义 gradio 应用程序主题 |
-| toolbox.py | 工具类库，用于协助实现各种功能 |
-| crazy_functions\crazy_functions_test.py | 测试 crazy_functions 中的各种函数 |
-| crazy_functions\crazy_utils.py | 工具函数，用于字符串处理、异常检测、Markdown 格式转换等 |
-| crazy_functions\Latex全文润色.py | 对整个 Latex 项目进行润色和纠错 |
-| crazy_functions\Latex全文翻译.py | 对整个 Latex 项目进行翻译 |
-| crazy_functions\__init__.py | 模块初始化文件，标识 `crazy_functions` 是一个包 |
-| crazy_functions\下载arxiv论文翻译摘要.py | 下载 `arxiv` 论文的 PDF 文件，并提取摘要和翻译 |
-
-这些程序源文件提供了基础的文本和语言处理功能、工具函数和高级插件，使 Chatbot 能够处理各种复杂的学术文本问题，包括润色、翻译、搜索、下载、解析等。
-
-## 用一张Markdown表格简要描述以下文件的功能：
-crazy_functions\代码重写为全英文_多线程.py, crazy_functions\图片生成.py, crazy_functions\对话历史存档.py, crazy_functions\总结word文档.py, crazy_functions\总结音视频.py, crazy_functions\批量Markdown翻译.py, crazy_functions\批量总结PDF文档.py, crazy_functions\批量总结PDF文档pdfminer.py, crazy_functions\批量翻译PDF文档_多线程.py, crazy_functions\理解PDF文档内容.py, crazy_functions\生成函数注释.py, crazy_functions\联网的ChatGPT.py, crazy_functions\解析JupyterNotebook.py, crazy_functions\解析项目源代码.py, crazy_functions\询问多个大语言模型.py, crazy_functions\读文章写摘要.py。根据以上分析，用一句话概括程序的整体功能。
-
-| 文件名 | 功能简述 |
 | --- | --- |
-| 代码重写为全英文_多线程.py | 将Python源代码文件中的中文内容转化为英文 |
-| 图片生成.py | 根据激励文本使用GPT模型生成相应的图像 |
-| 对话历史存档.py | 将每次对话记录写入Markdown格式的文件中 |
-| 总结word文档.py | 对输入的word文档进行摘要生成 |
-| 总结音视频.py | 对输入的音视频文件进行摘要生成 |
-| 批量Markdown翻译.py | 将指定目录下的Markdown文件进行中英文翻译 |
-| 批量总结PDF文档.py | 对PDF文件进行切割和摘要生成 |
-| 批量总结PDF文档pdfminer.py | 对PDF文件进行文本内容的提取和摘要生成 |
-| 批量翻译PDF文档_多线程.py | 将指定目录下的PDF文件进行中英文翻译 |
-| 理解PDF文档内容.py | 对PDF文件进行摘要生成和问题解答 |
-| 生成函数注释.py | 自动生成Python函数的注释 |
-| 联网的ChatGPT.py | 使用网络爬虫和ChatGPT模型进行聊天回答 |
-| 解析JupyterNotebook.py | 对Jupyter Notebook进行代码解析 |
-| 解析项目源代码.py | 对指定编程语言的源代码进行解析 |
-| 询问多个大语言模型.py | 使用多个大语言模型对输入进行处理和回复 |
-| 读文章写摘要.py | 对论文进行解析和全文摘要生成 |
+| check_proxy.py | 检查代理是否有效，并获取代理的地理位置信息。 |
+| colorful.py | 在终端中输出彩色的文本。 |
+| config.py | 配置程序的参数和选项。 |
+| config_private.py | 包含不同API的相关配置信息。 |
+| core_functional.py | 包含核心功能的描述和处理函数。 |
+| cradle.py | 用于解析项目源代码、对话历史存档、批量翻译PDF文档等功能。 |
+| cradle2.py | 可能是cradle功能的改进版本或者拓展实现。 |
+| crazy_functional.py | 提供各种功能函数和工具，如数据分批处理、命令行参数解析等。 |
+| main.py | 搭建一个交互界面，提供问答机器人和其他高级功能。 |
+| multi_language.py | 多语言翻译工具，支持翻译源代码和其他文本。 |
+| toolbox.py | 提供一些实用函数和装饰器，帮助实现常用功能。 |
+| chatglm微调工具.py | 进行微调数据集生成的工具。 |
+| crazy_utils.py | 提供一些实用函数，如输入裁剪、热更新请求等。 |
+| Langchain知识库.py | 知识库问答和读取知识库的功能。 |
+| Latex全文润色.py | 对Latex文件进行全文润色和纠错的功能。 |
+| Latex全文翻译.py | 对Latex项目进行全文翻译的功能。 |
+| crazy_functions\Latex输出PDF结果.py                          | 处理Latex项目，提供输出PDF的功能              |
+| crazy_functions\__init__.py                                 | 初始化模块和导入其他函数和类                    |
+| crazy_functions\下载arxiv论文翻译摘要.py                        | 下载arxiv论文，进行翻译和摘要提取                |
+| crazy_functions\交互功能函数模板.py                            | 提供交互功能的函数模板                           |
+| crazy_functions\代码重写为全英文_多线程.py                       | 将代码重写为全英文，使用多线程处理                |
+| crazy_functions\命令行助手.py                                 | 提供命令行助手功能，与用户交互，并执行相应操作       |
+| crazy_functions\图片生成.py                                   | 生成图片，使用OpenAI的API进行图像生成              |
+| crazy_functions\对话历史存档.py                                | 存档和读取对话历史记录的功能                       |
+| crazy_functions\总结word文档.py                                | 对word文档进行总结和处理                           |
+| crazy_functions\总结音视频.py                                  | 对音频和视频进行总结和处理                         |
+| crazy_functions\批量Markdown翻译.py                            | 批量翻译Markdown文件的功能                        |
+| crazy_functions\批量总结PDF文档.py                              | 批量总结PDF文档的功能                            |
+| crazy_functions\批量总结PDF文档pdfminer.py                     | 使用pdfminer解析pdf文件，进行文本提取和处理         |
+| crazy_functions\批量翻译PDF文档_多线程.py                        | 批量翻译PDF文档的功能，使用多线程处理               |
+| crazy_functions\数学动画生成manim.py                           | 生成数学动画的功能，使用manim库                   |
+| crazy_functions\理解PDF文档内容.py                            | 解析PDF文件内容，提取关键信息                      |
+| crazy_functions\生成函数注释.py             | 为函数生成注释文档的功能                                       |
+| crazy_functions\联网的ChatGPT.py              | 实现联网的ChatGPT对话功能                                     |
+| crazy_functions\联网的ChatGPT_bing版.py        | 使用Bing搜索引擎实现的联网ChatGPT对话功能                        |
+| crazy_functions\虚空终端.py                  | 提供虚空终端的功能，处理用户意图与操作                       |
+| crazy_functions\解析JupyterNotebook.py     | 解析Jupyter Notebook文件的功能，提取代码块                    |
+| crazy_functions\解析项目源代码.py           | 解析项目源代码文件的功能，进行整体项目分析                     |
+| crazy_functions\询问多个大语言模型.py        | 可同时向多个大语言模型进行问答的功能                           |
+| crazy_functions\语音助手.py                  | 实现语音助手的功能，执行音频和文字转换                        |
+| crazy_functions\读文章写摘要.py              | 读取文章并生成摘要的功能                                       |
+| crazy_functions\谷歌检索小助手.py              | 使用谷歌搜索引擎实现的文章检索功能                              |
+| crazy_functions\辅助功能.py                  | 提供一些辅助功能，如猜你想问和清除缓存                          |
+| crazy_functions\高级功能函数模板.py          | 提供高级功能函数的模板，具备界面刷新、错误捕获等功能            |
+| request_llm\bridge_all.py                 | 处理多个LLM模型通用接口，并提供相应的预测函数                  |
+| request_llm\bridge_chatglm.py             | 对接ChatGLM模型的通信接口，实现对话生成功能                   |
+| request_llm\bridge_chatglmft.py           | 对接ChatGLMFT模型的通信接口，实现对话生成功能                  |
+| request_llm\bridge_chatglmonnx.py         | 对接ChatGLM-ONNX模型的通信接口，实现本地模型句柄的功能         |
+| request_llm\bridge_chatgpt.py           | 提供与ChatGPT模型进行对话的功能                                |
+| request_llm\bridge_chatgpt_website.py   | 提供与ChatGPT模型进行对话的功能，用于网站界面集成                |
+| request_llm\bridge_claude.py            | 提供与chatGPT模型进行对话的桥接程序，支持长连接方式              |
+| request_llm\bridge_internlm.py          | 提供与神经语言模型进行交互的功能                                |
+| request_llm\bridge_jittorllms_llama.py  | 提供与JittorLLMs和Llama2模型进行交互的功能                      |
+| request_llm\bridge_jittorllms_pangualpha.py | 提供与JittorLLMs和PanguAlpha模型进行交互的功能                 |
+| request_llm\bridge_jittorllms_rwkv.py   | 提供与JittorLLMs和网站对话引擎RWKV进行交互的功能                |
+| request_llm\bridge_llama2.py            | 提供与LLaMA模型进行交互的功能                                  |
+| request_llm\bridge_moss.py              | 提供与MOSS模型进行交互的功能                                    |
+| request_llm\bridge_newbingfree.py       | 提供与NewBingFree模型进行交互的功能                             |
+| request_llm\bridge_qianfan.py           | 提供与QianFan模型进行交互的功能                                 |
+| request_llm\bridge_qwen.py              | 提供与Qwen模型进行交互的功能                                    |
+| request_llm\bridge_spark.py             | 提供与Spark模型进行交互的功能                                   |
+| request_llm\bridge_stackclaude.py       | 提供与StackClaude模型进行交互的功能                             |
+| request_llm\bridge_tgui.py              | 提供与TGUI模型进行交互的功能                                    |
+| request_llm\chatglmoonx.py              | 提供 ChatGLM 模型推理功能                                     |
+| request_llm\com_sparkapi.py     | 提供了与多个语言模型进行交互的综合文本处理和人机对话框架，并提供了与网站集成、长连接和特定模型的桥接程序 |
+| request_llm\edge_gpt_free.py   | 处理请求和会话，包括定义会话样式、处理HTTP请求头部信息和上下文参数等 |
+| request_llm\local_llm_class.py | 处理本地机器学习模型的请求和响应，包括加载模型、处理依赖关系等 |
 
-概括程序的整体功能：提供了一系列处理文本、文件和代码的功能，使用了各类语言模型、多线程、网络请求和数据解析技术来提高效率和精度。
 
-## 用一张Markdown表格简要描述以下文件的功能：
-crazy_functions\谷歌检索小助手.py, crazy_functions\高级功能函数模板.py, request_llm\bridge_all.py, request_llm\bridge_chatglm.py, request_llm\bridge_chatgpt.py, request_llm\bridge_jittorllms_llama.py, request_llm\bridge_jittorllms_pangualpha.py, request_llm\bridge_jittorllms_rwkv.py, request_llm\bridge_moss.py, request_llm\bridge_newbing.py, request_llm\bridge_newbingfree.py, request_llm\bridge_stackclaude.py, request_llm\bridge_tgui.py, request_llm\edge_gpt.py, request_llm\edge_gpt_free.py, request_llm\test_llms.py。根据以上分析，用一句话概括程序的整体功能。
+## [0/67] 请对下面的程序文件做一个概述: check_proxy.py
 
-| 文件名 | 功能描述 |
+该代码文件名为check_proxy.py，主要包含以下几个函数：
+
+1. check_proxy(proxies): 这个函数用于检查代理是否有效，并获取代理的地理位置信息。
+
+2. _check_with_backup_source(proxies): 这个函数是check_proxy函数的辅助函数，用于使用备用的数据源检查代理的地理位置。
+
+3. backup_and_download(current_version, remote_version): 这个函数用于备份和下载项目的新版本。
+
+4. patch_and_restart(path): 这个函数用于覆盖和重启项目，实现一键更新功能。
+
+5. get_current_version(): 这个函数用于获取当前项目版本号。
+
+6. auto_update(raise_error=False): 这个函数用于自动检查新版本并更新项目。
+
+7. warm_up_modules(): 这个函数用于执行一些模块的预热操作。
+
+以上是check_proxy.py文件的概述，代码主要功能是检查代理是否有效、备份和更新项目。
+
+## [1/67] 请对下面的程序文件做一个概述: colorful.py
+
+这个程序文件名为colorful.py，它主要实现了在终端中输出彩色的文本。程序文件首先导入了platform和stdout模块（存在于sys模块中），用于判断操作系统平台。接下来，根据操作系统平台决定是否导入colorama模块，并根据条件进行相应操作。然后，定义了一系列函数用于在终端输出不同颜色的文本。这些函数分为两类，一类是以print开头，用于直接打印彩色文本；另一类是以sprint开头，用于拼接彩色文本并返回结果。这个程序文件主要针对非Linux平台，通过导入colorama模块来实现彩色输出。
+
+## [2/67] 请对下面的程序文件做一个概述: config.py
+
+这个名为`config.py`的文件是一个Python源代码文件，用于配置程序的参数和选项。文件中包含了各种配置项，例如API密钥、代理设置、模型选择、程序界面布局、超时时间等。其中的配置项可以通过环境变量进行覆写。文件中还提供了一些注释来解释每个配置项的用途和设置方式。
+
+## [3/67] 请对下面的程序文件做一个概述: config_private.py
+
+这个配置文件包含了不同API的相关配置信息。具体来说，它包含了使用OpenAI API和Azure API的不同密钥、模型选择、代理设置，以及一些其他相关设置。此外，还有一些注释来指示可选项和示例。
+
+## [4/67] 请对下面的程序文件做一个概述: core_functional.py
+
+这个文件是一个核心功能的模块，包含了一些核心功能的描述和处理函数。其中`get_core_functions()`函数返回了一个字典，包含了不同核心功能的详细描述。`handle_core_functionality()`函数用于处理核心功能，并根据不同的功能进行相应的处理。
+
+## [5/67] 请对下面的程序文件做一个概述: cradle.py
+
+这是一个名为"cradle.py"的源代码文件。该文件包含以下内容：
+
+1. 引入了必要的库和模块。
+2. 定义了一个PydanticOutputParser类，它是BaseOutputParser的子类。该类用于解析输出文本，并根据指定的Pydantic模型解析为对象。
+3. 定义了一个名为LineList的Pydantic模型，表示问题列表。
+4. 定义了一个名为IntentionEnum的枚举类型，表示用户意图类型。
+5. 定义了一个名为UserIntention的Pydantic模型，表示用户意图。它包含了用户输入的内容、意图类型以及用户是否提供文件路径或URL的信息。
+6. 创建了一个PydanticOutputParser对象，使用UserIntention模型作为解析输出的目标模型。
+7. 调用PydanticOutputParser对象的get_format_instructions方法，获取格式化指令。
+
+以上就是这个源代码文件的概述。它主要包含了Pydantic模型的定义和解析方法的实现。
+
+## [6/67] 请对下面的程序文件做一个概述: cradle2.py
+
+cradle2.py是一个源代码文件，该文件可能用于一个名为"cradle"的项目。由于我无法查看代码，无法提供具体的文件概述。一般来说，文件名中的数字2可能表示该文件是某个功能的改进版本或者拓展实现。需要查看具体代码才能提供更详细的分析。
+
+## [7/67] 请对下面的程序文件做一个概述: crazy_functional.py
+
+这是一个名为"crazy_functional.py"的源代码文件。该文件主要包含了各种功能函数的导入和定义。这些功能函数包括解析项目源代码、对话历史存档、批量翻译PDF文档等。函数定义中还使用了一个名为"HotReload"的函数装饰器，用于实现热更新功能。整个文件分为两组插件，每组插件都包含多个功能函数。
+
+## [8/67] 请对下面的程序文件做一个概述: main.py
+
+该程序文件主要包含一个名为`main`的函数和一些导入语句。在导入语句中，它引入了一些模块和函数。
+
+该程序的主要功能是搭建一个使用Gradio库开发的交互界面，用于提供一个问答机器人。它从配置文件中读取一些参数（例如代理信息、模型信息等），设置一些界面元素，并处理用户输入。
+
+用户可以在界面中输入问题，并通过点击按钮或按下回车键进行提交。程序将使用输入的问题进行预测，并将预测结果显示在界面上。用户还可以上传文件进行处理，并使用一些高级功能插件对输入进行处理。界面上还有一些其他的功能按钮和选项，用于控制和调整界面的行为和外观。
+
+该程序还进行了一些日志记录和错误处理。在开始时，它会创建一个日志文件，并将日志输出重定向到该文件中。它还通过检查所需的依赖库的版本来确保正确安装了所需的依赖。
+
+总的来说，该程序提供了一个用户友好的界面，用于与问答机器人进行交互，并提供了一些额外的功能和设置选项。
+
+## [9/67] 请对下面的程序文件做一个概述: multi_language.py
+
+这个程序文件是一个用于多语言翻译的工具。它提供了以下功能：
+
+1. 使用配置文件进行设置，包括设置LLM模型和API密钥。
+2. 设置要翻译的语言和翻译提示。
+3. 通过运行`python multi_language.py`翻译源代码项目。
+4. 将翻译后的程序保存在`multi-language\语言\*`目录下。
+5. 提供了一些附加功能，如缓存翻译映射和共享翻译映射。
+
+程序中还包含了一些辅助函数，如字符串操作、缓存函数和翻译函数。
+
+## [10/67] 请对下面的程序文件做一个概述: toolbox.py
+
+这个源代码文件是一个实用工具箱，它包含了一些函数和装饰器，用于帮助开发者实现一些功能。文件有两个主要部分：
+
+第一部分是一些函数插件的输入输出接口，如ChatBotWithCookies、ArgsGeneralWrapper、update_ui等。这些函数用于连接输入参数和输出结果，提供更方便的接口给开发人员。
+
+第二部分是一些其他小工具，如write_results_to_file、trimmed_format_exc等。这些小工具提供了一些常用的功能，如将结果写入文件、格式化输出异常等。
+
+总的来说，这个源代码文件提供了一些实用的函数和工具，可以帮助开发者更方便地实现一些功能。
+
+## [11/67] 请对下面的程序文件做一个概述: crazy_functions\chatglm微调工具.py
+
+这个程序文件是一个Python脚本，名为"crazy_functions\chatglm微调工具.py"。它包含了几个函数和一些导入语句。函数的功能如下：
+
+1. `fetch_items(list_of_items, batch_size)`：生成器函数，将一个列表分批返回，每批大小为指定的`batch_size`。
+
+2. `string_to_options(arguments)`：将字符串参数解析为命令行参数，并返回`argparse.Namespace`对象。
+
+3. `微调数据集生成(txt, llm_kwargs, plugin_kwargs, chatbot, history, system_prompt, web_port)`：用于微调数据集生成的函数，接收多个输入参数，并在函数内调用其他函数和方法完成相应的操作。
+
+4. `启动微调(txt, llm_kwargs, plugin_kwargs, chatbot, history, system_prompt, web_port)`：用于启动微调的函数，接收多个输入参数，并在函数内调用其他函数和方法完成相应的操作。
+
+该文件还包含了一些导入语句，从其他模块中导入了一些工具函数和类，以及一些Python标准库模块。导入的模块和工具函数包括：`toolbox.CatchException`、`toolbox.update_ui`、`toolbox.promote_file_to_downloadzone`和`.crazy_utils.request_gpt_model_multi_threads_with_very_awesome_ui_and_high_efficiency`。导入的标准库模块有：`datetime`和`json`。
+
+总之，该文件定义了几个函数，用于实现微调数据集生成和启动微调的功能，并导入了一些工具函数和模块供这些函数使用。
+
+## [12/67] 请对下面的程序文件做一个概述: crazy_functions\crazy_utils.py
+
+这个程序文件包含了几个函数：
+
+1. `input_clipping(inputs, history, max_token_limit)`: 这个函数用于裁剪输入的文本，确保不超过给定的token数量限制。
+
+2. `request_gpt_model_in_new_thread_with_ui_alive(inputs, inputs_show_user, llm_kwargs, chatbot, history, sys_prompt, refresh_interval, handle_token_exceed, retry_times_at_unknown_error)`: 这个函数用于在新的线程中请求GPT模型，并保持用户界面的活跃性。函数的参数包括输入文本、用户界面的一些参数以及一些控制选项。
+
+3. `can_multi_process(llm)`: 这个函数用于判断是否可以使用多线程处理。它根据输入的LLM模型名称来判断是否可以多线程处理。
+
+4. `request_gpt_model_multi_threads_with_very_awesome_ui_and_high_efficiency(inputs_array, inputs_show_user_array, llm_kwargs, chatbot, history_array, sys_prompt_array, refresh_interval, max_workers, scroller_max_len, handle_token_exceed, show_user_at_complete, retry_times_at_unknown_error)`: 这个函数是一个使用多线程的高效请求GPT模型的版本。它可以实时在用户界面上显示数据流，使用线程池处理多个子任务，处理中途中止和错误情况，并提供一些参数控制选项。
+
+以上是这个程序文件中定义的函数的简要概述。
+
+## [13/67] 请对下面的程序文件做一个概述: crazy_functions\Langchain知识库.py
+
+该文件是一个Python源代码文件，位于crazy_functions目录下的Langchain知识库.py文件。该文件包含了两个函数：知识库问答()和读取知识库作答()。这两个函数的功能是与知识库进行交互，在聊天界面上显示问题和回答。知识库问答()函数用于构建知识库并回答问题，读取知识库作答()函数用于从已经构建的知识库中回答问题。这些函数使用了一些依赖库和工具函数，包括toolbox、CatchException、update_ui和ProxyNetworkActivate。代码中还有一些注释用于解释每个参数和函数的作用。
+
+## [14/67] 请对下面的程序文件做一个概述: crazy_functions\Latex全文润色.py
+
+这个源代码文件是一个用于Latex全文润色的Python脚本。它包含了一个名为`PaperFileGroup`的类和三个函数。`PaperFileGroup`类是用来处理Latex文件的分割、合并和写入结果的。三个函数分别是`多文件润色`、`Latex英文润色`和`Latex中文润色`，它们分别用于对整个Latex项目进行润色和纠错。
+
+## [15/67] 请对下面的程序文件做一个概述: crazy_functions\Latex全文翻译.py
+
+这个文件名为"crazy_functions\Latex全文翻译.py"，整个文件包含了多个函数和一个类。
+
+主要函数：
+- "多文件翻译"函数，用于对整个Latex项目进行翻译。
+- "Latex英译中"函数，用于将Latex项目从英文翻译成中文。
+- "Latex中译英"函数，用于将Latex项目从中文翻译成英文。
+
+主要类：
+- "PaperFileGroup"类，用于处理Latex项目的文件划分和处理。
+
+这个文件的功能是对Latex项目进行全文翻译，支持将整个项目从英文翻译成中文或者从中文翻译成英文。
+
+## [16/67] 请对下面的程序文件做一个概述: crazy_functions\Latex输出PDF结果.py
+
+该源代码文件是一个Python脚本，包含了一些函数和工具函数。其中的函数主要用于处理Latex项目，提供了对Latex项目进行英文纠错和中文翻译的功能。代码中还包含了一些工具函数，用于文件操作、网络请求、UI更新等。整体而言，该脚本用于处理Latex项目的纠错和翻译，并生成对应的PDF。
+
+## [17/67] 请对下面的程序文件做一个概述: crazy_functions\__init__.py
+
+这个程序文件是一个Python模块的初始化文件。它是一个名为"crazy_functions"的模块的一部分，用来组织和导入该模块中的其他函数和类。该文件没有具体的实现代码，主要用于设置模块的命名空间和导入其他模块的函数和类。
+
+## [18/67] 请对下面的程序文件做一个概述: crazy_functions\下载arxiv论文翻译摘要.py
+
+这个源代码文件名为"crazy_functions\下载arxiv论文翻译摘要.py"，它包含了一些函数和依赖的导入语句。主要的函数是`download_arxiv_`和`get_name`，它们分别用于下载arxiv论文和获取论文的标题和其他信息。此外，还有一个名为`下载arxiv论文并翻译摘要`的函数，它调用了前面两个函数，并使用GPT模型提取摘要并翻译为中文。整体而言，这个文件是一个用于从arxiv网站下载论文并进行翻译的工具。
+
+## [19/67] 请对下面的程序文件做一个概述: crazy_functions\交互功能函数模板.py
+
+该程序文件名为"crazy_functions\交互功能函数模板.py"，它定义了一个名为"交互功能模板函数"的函数。该函数接受多个参数，并通过与用户进行交互来执行特定的功能。
+
+该函数中包含了一些注释来解释每个参数的作用。在函数的主体中，首先清空了历史记录，并向聊天显示框添加了一条消息。之后，根据插件的状态执行不同的逻辑。如果状态为"wait_user_keyword"，则解除插件锁定并获取用户输入的关键字。然后，根据关键字从指定网站获取相应的图片，提取其中的图片URL，并以Markdown格式显示给用户。
+
+除了"交互功能模板函数"之外，程序文件还定义了一个辅助函数"get_image_page_by_keyword"，用于根据关键字从网站获取图片页面，并提取其中的图片URL。
+
+总的来说，该程序文件实现了一个交互式的功能模板，用于接收用户输入的关键字，并从网站中获取相关的图片URL并显示给用户。
+
+## [20/67] 请对下面的程序文件做一个概述: crazy_functions\代码重写为全英文_多线程.py
+
+这个文件是一个Python脚本，名为"crazy_functions\代码重写为全英文_多线程.py"。这个脚本包含了一些函数和一个主要的多线程函数"全项目切换英文"。多线程函数会对项目中的代码文件进行处理，将其中的中文转化为英文，并将处理后的代码存入新的文件中。这个脚本还导入了一些其他的模块和函数来辅助执行任务。
+
+## [21/67] 请对下面的程序文件做一个概述: crazy_functions\命令行助手.py
+
+这个程序文件名为"crazy_functions\命令行助手.py"，主要定义了一个名为"命令行助手"的函数。该函数接受多个参数，包括txt、llm_kwargs、plugin_kwargs、chatbot、history、system_prompt和web_port等。函数内部实现了清空历史、输入提示等功能，并调用其他模块的函数进行一系列操作。最后，通过yield语句将结果返回给调用者。
+
+## [22/67] 请对下面的程序文件做一个概述: crazy_functions\图片生成.py
+
+这是一个用Python编写的图像生成模块。它从`toolbox`和`.crazy_utils`导入了一些函数和模块。主要功能是使用OpenAI的API生成图像，并将图像保存到本地。它包含一个名为`gen_image`的函数，该函数负责生成图像和保存到本地。还包含一个名为`图片生成`的生成器函数，接受一些参数并生成图像。在生成图像的过程中，会在聊天界面显示一些提示信息。
+
+## [23/67] 请对下面的程序文件做一个概述: crazy_functions\对话历史存档.py
+
+这个程序文件名为"对话历史存档.py"，包含了一些函数用来处理对话历史的存档和读取。其中的函数有：
+
+- `write_chat_to_file(chatbot, history=None, file_name=None)`: 将对话记录以Markdown格式写入文件中，并返回文件的绝对路径。
+- `gen_file_preview(file_name)`: 从文件中读取内容，并返回前100个非空的历史记录。
+- `read_file_to_chat(chatbot, history, file_name)`: 从文件中读取内容，恢复对话历史。
+- `对话历史存档(txt, llm_kwargs, plugin_kwargs, chatbot, history, system_prompt, web_port)`: 保存当前对话历史到文件中。
+- `载入对话历史存档(txt, llm_kwargs, plugin_kwargs, chatbot, history, system_prompt, web_port)`: 从文件中读取并加载对话历史。
+- `删除所有本地对话历史记录(txt, llm_kwargs, plugin_kwargs, chatbot, history, system_prompt, web_port)`: 删除所有本地保存的对话历史文件。
+
+这些函数使用了一些辅助函数和模块，例如`re`、`os`等。对话历史记录被保存在'gpt_log/'目录下，以HTML文件形式存储。
+
+## [24/67] 请对下面的程序文件做一个概述: crazy_functions\总结word文档.py
+
+这个源代码文件是用Python编写的一个名为"crazy_functions\总结word文档.py"的文件。它包含了两个函数：解析docx和总结word文档。
+
+- 解析docx函数接受一些参数，包括文件清单、项目文件夹、关键字参数等。它首先检查文件清单中的文件类型，对于.docx文件，它使用python-docx模块来解析文件内容；对于.doc文件，它使用pywin32模块，并通过Microsoft Word应用程序来打开文件并获取内容。最后，它将文件内容分割成适合于PDF的片段，并逐个片段进行概述，将结果写入文件。
+
+- 总结word文档函数也接受一些参数，包括文本、关键字参数等。该函数先尝试导入docx模块，如果导入失败，则报告异常。然后，它检查输入参数，并搜索需要处理的文件清单。若无法找到文件清单，则报告异常。最后，它调用解析docx函数来处理文件清单中的文件。
+
+## [25/67] 请对下面的程序文件做一个概述: crazy_functions\总结音视频.py
+
+这个文件名为 "总结音视频.py" 的代码文件包含了两个函数：split_audio_file和AnalyAudio。
+
+split_audio_file函数用于将给定的音频文件切割成多个片段。它首先创建一个存储切割音频的文件夹，然后读取音频文件并计算文件的总时长和切割点。接下来，它逐个切割音频文件，并将切割后的片段写入到新的音频文件中。最后，它将所有切割的音频文件路径存储在一个列表中，并返回该列表。
+
+AnalyAudio函数用于对音频文件进行解析和总结。它首先设置OpenAI密钥和模型，然后根据文件清单逐个处理音频文件。对于每个音频文件，它首先提取文件扩展名并将视频中的音频提取出来。然后，它调用一个whisper模型将音频转换为文字，并对转换后的文字进行总结。最后，它将总结的结果写入到一个文件中。完成所有音频文件的处理后，它删除中间文件夹并返回总结的结果。
+
+这个代码文件还导入了一些依赖库，并定义了一些工具函数和常量。
+
+## [26/67] 请对下面的程序文件做一个概述: crazy_functions\批量Markdown翻译.py
+
+该代码文件是一个Python脚本，名为crazy_functions\批量Markdown翻译.py。它引入了一些模块并定义了几个类和函数。其中包括一个称为PaperFileGroup的类，该类用于处理Markdown文件的分割和合并。还有一些用于处理文件和执行翻译的函数，如多文件翻译、Markdown英译中、Markdown中译英和Markdown翻译指定语言。
+
+## [27/67] 请对下面的程序文件做一个概述: crazy_functions\批量总结PDF文档.py
+
+此程序文件是一个用于批量总结PDF文档的Python脚本。它导入了一些工具箱和模块，并定义了两个函数：`解析PDF`和`批量总结PDF文档`。
+
+`解析PDF`函数接受文件清单、项目文件夹、关键字参数、聊天机器人、历史记录和系统提示作为输入。它对每个文件进行一系列处理步骤，包括切割PDF、提取高价值信息、迭代地历遍文章提取精炼信息、整理历史并提取总结。最后，它会将结果写入文件，并显示在界面上。
+
+`批量总结PDF文档`函数接受文本、关键字参数、插件关键字参数、聊天机器人、历史记录、系统提示和网页端口作为输入。它首先导入所需的依赖项，然后检查输入参数并搜索需要处理的文件。如果没有找到文件，或者无法访问文件，则会报告错误。然后调用`解析PDF`函数来处理文件。
+
+以上是该程序文件的主要内容。
+
+## [28/67] 请对下面的程序文件做一个概述: crazy_functions\批量总结PDF文档pdfminer.py
+
+这个程序文件名为crazy_functions\批量总结PDF文档pdfminer.py，代码主要包含以下几个函数：
+1. readPdf: 用于读取pdf文件，并返回文本内容。
+2. 解析Paper: 对给定的文件列表进行分析，包括.tex和.pdf文件。根据文件类型分别调用readPdf函数和处理.tex文件的逻辑，并使用PDF解析工具、BeautifulSoup来提取文本内容。然后使用GPT模型进行文章概括的请求，分别生成中文和英文摘要。
+3. 批量总结PDF文档pdfminer: 主函数，用于批量总结PDF文档。该函数导入pdfminer和bs4两个依赖库，然后获取项目文件夹下的所有.tex和.pdf文件，并将文件列表传递给解析Paper函数进行分析。
+
+## [29/67] 请对下面的程序文件做一个概述: crazy_functions\批量翻译PDF文档_多线程.py
+
+这是一个名为"批量翻译PDF文档_多线程.py"的代码文件。该文件导入了一些工具箱和模块，并定义了一个名为"批量翻译PDF文档"的函数。该函数的功能是批量翻译PDF文档，并通过多线程进行处理。在函数中，先禁用了自动推广功能，并尝试导入一些依赖库。随后，根据输入的参数找到相应的PDF文件，然后根据文件路径解析PDF文件。根据找到的可用GROBID服务的URL，选择不同的解析方法进行PDF解析和翻译。如果没有找到可用的GROBID服务，函数将使用旧版代码进行解析和翻译。最后，将翻译结果写入文件，并提供文件清单用于下载。
+
+## [30/67] 请对下面的程序文件做一个概述: crazy_functions\数学动画生成manim.py
+
+这个程序文件是一个用于生成数学动画的manim插件。它包含以下几个函数：
+
+- `inspect_dependency`: 用于检查是否导入了manim依赖，并给出安装建议。
+- `eval_manim`: 用于执行输入的manim代码并生成动画。
+- `get_code_block`: 从回复中获取manim代码块。
+- `动画生成`: 主要的函数插件功能，用于生成数学动画。
+
+其中，`动画生成`函数是插件的主要功能，它接受用户输入的文本并通过GPT模型生成相应的manim代码，然后将代码转换为动画。整个过程中还包含了一些辅助函数，如`inspect_dependency`用于检查依赖，`get_code_block`用于获取代码块。
+
+此外，程序文件还包含了一些网上搜集的manim代码示例，用于辅助GPT生成代码。
+
+## [31/67] 请对下面的程序文件做一个概述: crazy_functions\理解PDF文档内容.py
+
+这是一个名为"理解PDF文档内容.py"的Python程序文件。该文件包含了一个名为"解析PDF"的函数和一个装饰器函数"理解PDF文档内容标准文件输入"。
+
+函数"解析PDF"接受多个参数，包括文件名、参数字典、聊天机器人对象、历史记录、系统提示等。该函数的目标是解析给定的PDF文件，并提取出其中的关键信息。具体步骤包括切割PDF文件、提取摘要信息、迭代地遍历整个文章并提取精炼信息、整理历史记录等。
+
+装饰器函数"理解PDF文档内容标准文件输入"接受多个参数，包括输入文本、参数字典、聊天机器人对象、历史记录、系统提示和网络端口等。该函数的目标是解析传入的文本文件，并调用函数"解析PDF"来处理解析任务。
+
+该程序文件还引入了一些模块和函数，并包含一些用于异常处理和界面更新的代码。
+
+## [32/67] 请对下面的程序文件做一个概述: crazy_functions\生成函数注释.py
+
+这个程序文件名为"生成函数注释.py"，它包含了两个函数：`生成函数注释`和`批量生成函数注释`。
+
+`生成函数注释`函数接受多个参数，包括`file_manifest`（文件清单）、`project_folder`（项目文件夹）、`llm_kwargs`（参数）、`plugin_kwargs`（参数）、`chatbot`（聊天机器人）、`history`（历史记录）和`system_prompt`（系统提示）。它首先打印"begin analysis on:"和传入的`file_manifest`的值。然后，它使用`os.path.relpath`函数获取相对路径，将路径和文件内容插入到一个字符串中，并将这个字符串传递给`chatbot`。接下来，它使用协程`request_gpt_model_in_new_thread_with_ui_alive`向GPT模型发送请求，并将返回的结果添加到`chatbot`和`history`中。最后，它使用`write_results_to_file`函数将`history`中的结果写入文件，并将"完成了吗？"和结果添加到`chatbot`。
+
+`批量生成函数注释`函数接受多个参数，包括`txt`、`llm_kwargs`、`plugin_kwargs`、`chatbot`、`history`、`system_prompt`和`web_port`。它首先清空`history`，然后检查`txt`是否为文件路径。如果是文件路径，则将其赋值给`project_folder`；如果不是文件路径，则将错误信息添加到`chatbot`和`history`。接下来，它使用`glob.glob`函数获取项目文件夹中所有的.py和.cpp文件，并将结果赋值给`file_manifest`。如果`file_manifest`为空，则将错误信息添加到`chatbot`和`history`。最后，它通过调用`生成函数注释`函数来生成函数注释。
+
+这个程序文件的主要功能是在给定的文件清单中对每个文件的函数进行注释生成，并将结果输出到指定的聊天机器人中。
+
+## [33/67] 请对下面的程序文件做一个概述: crazy_functions\联网的ChatGPT.py
+
+该程序文件名为"ChatGPT.py"，它包含以下几个函数和模块：
+
+1. 导入的模块：
+   - `CatchException`：一个装饰器函数，用于捕捉异常。
+   - `update_ui`：一个用于更新用户界面的函数。
+   - `requests`：一个用于发送HTTP请求的库。
+   - `BeautifulSoup`：一个用于解析HTML文档的库。
+   - `model_info`：从`request_llm.bridge_all`模块中导入的一个变量。
+   - `get_conf`：从`toolbox`模块中导入的函数。
+
+2. 函数定义：
+   - `google(query, proxies)`：使用Google搜索引擎搜索指定关键词，并返回搜索结果的标题和链接。
+   - `scrape_text(url, proxies)`：从指定的网页中抓取文本内容并返回。
+   - `连接网络回答问题(txt, llm_kwargs, plugin_kwargs, chatbot, history, system_prompt, web_port)`：一个装饰了异常捕捉的函数，用于处理联网的问题。其中包括使用Google搜索引擎搜索相关内容，访问网页并抓取文本内容，并最后结合搜索结果使用ChatGPT模型来回答问题。
+
+以上是程序文件的基本概述。
+
+## [34/67] 请对下面的程序文件做一个概述: crazy_functions\联网的ChatGPT_bing版.py
+
+这个程序文件包含了一些函数和导入的模块。主要功能是使用Bing搜索引擎进行搜索，并从搜索结果中提取信息来回答问题。具体的函数包括：
+
+1. `bing_search`：使用Bing搜索引擎进行搜索，并从搜索结果中提取相关的标题和链接。
+2. `scrape_text`：从给定的网页URL中爬取文本内容。先使用请求库从网页获取HTML，然后使用BeautifulSoup解析HTML，提取文本内容，并进行处理和清理。
+3. `连接bing搜索回答问题`：该函数是一个装饰器包装的函数，用于处理用户输入的文本，进行搜索和信息提取，并使用ChatGPT生成回答。该函数还包含了一些参数，用于处理界面更新和历史记录。
+
+另外，代码还导入了一些模块和函数，包括`CatchException`，`update_ui`，`request_gpt_model_in_new_thread_with_ui_alive`，和一些第三方模块，如`requests`，`beautifulsoup4`。
+
+这个程序文件的主要目的是实现一个聊天功能，可以从互联网中获取信息，并使用ChatGPT进行回答。
+
+## [35/67] 请对下面的程序文件做一个概述: crazy_functions\虚空终端.py
+
+该程序文件的名称是"crazy_functions\虚空终端.py"。文件中包含了以下内容：
+
+1. 引入了一些需要的模块和函数。
+2. 定义了一个枚举类IntentionEnum，一个数据模型类UserIntention。
+3. 定义了几个函数，包括execute_plugin、chat和自动终端。
+4. 自动终端函数包含了对用户意图的分析和处理逻辑，包括根据不同的用户意图执行不同的操作。
+5. 该文件还包含了一些注释和提示信息。
+
+总的来说，这个文件的功能是实现一个自动终端的功能，根据用户的输入分析用户的意图，并根据不同的意图执行相应的操作。
+
+## [36/67] 请对下面的程序文件做一个概述: crazy_functions\解析JupyterNotebook.py
+
+这是一个名为"crazy_functions\解析JupyterNotebook.py"的源代码文件。该文件包含了几个函数和一个类。主要功能是解析Jupyter Notebook文件，并将结果打印到控制台和写入文件。其中包括以下函数和类：
+
+- `PaperFileGroup`类：表示一组文件，包含文件路径、文件内容和其他相关信息。
+- `parseNotebook`函数：解析Jupyter Notebook文件，返回代码块的字符串表示。
+- `ipynb解释`函数：根据给定的Jupyter Notebook文件列表，使用多线程发送请求到GPT模型，并将结果记录到`chatbot`和`history`中。
+- `解析ipynb文件`函数：对给定的IPynb文件进行解析。该函数首先清空`history`，然后检查文件路径是否存在，并根据文件类型选择对应的处理方式。最后调用`ipynb解释`函数进行解析。
+
+以上是该文件代码的概述。
+
+## [37/67] 请对下面的程序文件做一个概述: crazy_functions\解析项目源代码.py
+
+这是一个Python源代码项目的解析程序。它包含多个解析函数，每个函数可以解析不同类型的项目，例如Python项目、C项目、C项目的头文件和Java项目。该程序使用了一些工具函数，例如更新用户界面、捕获异常、报告异常和将结果写入文件。该程序主要有两个步骤，第一步是逐个文件分析，使用多线程进行请求；第二步是综合分析，使用单线程对文件进行分组和迭代处理。该程序会生成一份汇总报告，并将结果写入文件。
+
+函数列表：
+- 解析项目本身：解析一个项目的源代码文件。
+- 解析一个Python项目：解析一个Python项目的源代码文件。
+- 解析一个C项目的头文件：解析一个C项目的头文件。
+- 解析一个C项目：解析一个C项目的源代码文件。
+- 解析一个Java项目：解析一个Java项目的源代码文件。
+
+## [38/67] 请对下面的程序文件做一个概述: crazy_functions\询问多个大语言模型.py
+
+这个程序文件包含两个函数：
+
+1. `同时问询`函数：指定了多个参数，包括`txt`、`llm_kwargs`、`plugin_kwargs`、`chatbot`、`history`、`system_prompt`和`web_port`。函数清空了历史记录，然后在聊天显示框中显示一条信息。接下来，函数通过调用`request_gpt_model_in_new_thread_with_ui_alive`函数请求GPT模型的响应。最后，函数更新了聊天历史记录，并刷新了界面。
+
+2. `同时问询_指定模型`函数：同样指定了多个参数，包括`txt`、`llm_kwargs`、`plugin_kwargs`、`chatbot`、`history`、`system_prompt`和`web_port`。函数清空了历史记录，并在聊天显示框中显示一条信息。然后，函数通过调用`request_gpt_model_in_new_thread_with_ui_alive`函数请求GPT模型的响应。最后，函数更新了聊天历史记录，并刷新了界面。
+
+## [39/67] 请对下面的程序文件做一个概述: crazy_functions\语音助手.py
+
+这是一个名为语音助手的Python文件。它包含了几个类和函数。
+
+类：
+- WatchDog：一个监视器类，用于监控时间间隔和执行回调函数。
+- AsyncGptTask：一个异步任务类，用于创建并管理子线程。
+- InterviewAssistant：一个面试助手类，继承自AliyunASR类，用于处理音频和文字转换。
+
+函数：
+- 语音助手：一个装饰了异常捕获的函数，用于初始化和启动面试助手实例。
+
+该文件依赖于其他模块和库，包括toolbox、crazy_functions、request_llm和numpy等。它还导入了一些类和函数，如update_ui、CatchException、get_conf和markdown_convertion。
+
+该文件的主要功能是实现一个语音助手，通过音频和文字转换来进行面试。它使用阿里云的语音识别服务进行音频转换，并使用其他辅助功能和线程来实现更复杂的功能。
+
+## [40/67] 请对下面的程序文件做一个概述: crazy_functions\读文章写摘要.py
+
+这个程序文件名为"读文章写摘要.py"，主要定义了两个函数：解析Paper和读文章写摘要。其中，解析Paper函数根据传入的文件路径和相关参数进行论文解析，然后调用request_gpt_model_in_new_thread_with_ui_alive函数获取论文摘要。
+
+而读文章写摘要函数首先进行输入栏的校验，然后根据输入的txt路径获取项目文件夹和文件清单，再调用解析Paper函数对每个文件进行解析和生成摘要。
+
+## [41/67] 请对下面的程序文件做一个概述: crazy_functions\谷歌检索小助手.py
+
+这个程序文件名为"crazy_functions\谷歌检索小助手.py"，代码中定义了两个函数："get_meta_information"和"谷歌检索小助手"。"get_meta_information"函数用于获取给定URL的元信息，包括文章标题、作者、引用次数、摘要等。"谷歌检索小助手"函数是一个装饰函数，用于分析给定谷歌学术搜索页面中出现的所有文章，并提取相关信息。
+
+该文件还导入了一些依赖模块，包括"requests"、"arxiv"、"difflib"和"BeautifulSoup"等。通过发送GET请求并解析网页内容，获取文章的相关信息。程序还使用了一些帮助函数来进行字符串相似度比较和更新用户界面等操作。
+
+在主函数中，首先输出一个关于程序功能的提示信息。然后尝试导入依赖模块，如果导入失败则给出安装建议。接着清空历史记录，调用"get_meta_information"函数获取文章的元信息列表。将元信息列表分批处理，在每个批次中调用"request_gpt_model_in_new_thread_with_ui_alive"函数请求AI模型的输出，并将结果保存在历史记录中。最后输出程序的完成状态和相关的操作建议。
+
+整个程序的功能是从谷歌学术搜索页面中获取文章元信息，并使用AI模型进行进一步分析和处理。
+
+## [42/67] 请对下面的程序文件做一个概述: crazy_functions\辅助功能.py
+
+这个文件是辅助功能模块辅助功能.py。它包括两个函数：猜你想问和清除缓存。猜你想问函数接受一些参数，根据输入的文本生成回答并更新聊天记录，最后刷新界面。清除缓存函数删除本地缓存文件夹并更新聊天记录，最后也会刷新界面。这个文件还引入了一些外部模块，并使用了一些工具函数来处理界面更新和异常捕捉。
+
+## [43/67] 请对下面的程序文件做一个概述: crazy_functions\高级功能函数模板.py
+
+这是一个名为"高级功能函数模板.py"的文件，它包含了一个名为"高阶功能模板函数"的函数。该函数接受多个参数，包括用户输入的文本、GPT模型参数、插件模型参数、聊天显示框的句柄等等。函数的作用是在聊天显示框中展示历史事件，并要求用户发送相关图片。函数使用了一些工具函数来实现界面更新和错误捕获等功能。
+
+## [44/67] 请对下面的程序文件做一个概述: request_llm\bridge_all.py
+
+该文件是一个用于处理多个LLM模型通用接口的Python脚本。它定义了两个函数`predict()`和`predict_no_ui_long_connection()`，用于调用底层的LLM模型。
+
+其中`predict()`函数用于正常的对话场景，具备完备的交互功能，但不可用于多线程；
+`predict_no_ui_long_connection()`函数具备多线程调用能力，可以在函数插件中被调用，且简洁灵活。
+
+文件中还定义了一些endpoint的URL地址和模型信息，以及一个用于延迟加载tokenizer的类LazyloadTiktoken。
+
+## [45/67] 请对下面的程序文件做一个概述: request_llm\bridge_chatglm.py
+
+这个程序文件是一个Python脚本文件，文件名为`request_llm\bridge_chatglm.py`。代码的功能是使用ChatGLM模型实现对话生成。
+
+代码中定义了一个名为`GetGLMHandle`的类，该类继承自`Process`类，并包含一些方法和属性。`GetGLMHandle`类的作用是创建子进程，在子进程中加载ChatGLM模型，并提供对话生成的功能。
+
+代码还定义了两个函数`predict_no_ui_long_connection`和`predict`，这两个函数分别是多线程方法和单线程方法，用于调用`GetGLMHandle`类的实例提供的对话生成功能。
+
+代码最后创建了一个全局变量`glm_handle`，初始化为`None`，用于存储`GetGLMHandle`类的实例对象。
+
+## [46/67] 请对下面的程序文件做一个概述: request_llm\bridge_chatglmft.py
+
+这个程序文件是用于与ChatGLMFT进行通信的Python脚本。它使用了transformers库来加载和使用ChatGLMFT模型，还导入了其他必要的库和模块。文件定义了一些函数和类来处理与ChatGLMFT的通信，并提供了预测函数来预测输入的文本。整个文件的主要功能是处理历史记录、加载ChatGLMFT模型参数、发送请求和接收响应。
+
+## [47/67] 请对下面的程序文件做一个概述: request_llm\bridge_chatglmonnx.py
+
+这个程序文件是一个Python模块，文件名是`request_llm\bridge_chatglmonnx.py`。它实现了一个使用ChatGLM-ONNX模型的本地模型句柄类`GetONNXGLMHandle`，该类继承自`LocalLLMHandle`。该模块还定义了一些辅助函数和变量。
+
+具体来说，该程序文件执行的主要操作有：
+1. 导入所需的依赖库：`transformers`、`time`、`threading`、`importlib`、`Process`、`Pipe`、`LocalLLMHandle`、`get_local_llm_predict_fns`、`SingletonLocalLLM`、`ChatGLMModel`等。
+
+2. 定义一个字符串变量`model_name`，其值为"ChatGLM-ONNX"。
+
+3. 定义一个字符串变量`cmd_to_install`，其值为"`pip install -r request_llm/requirements_chatglm_onnx.txt`"。
+
+4. 定义一个单例类`GetONNXGLMHandle`，继承自`LocalLLMHandle`，用于处理本地模型。
+
+5. 在`GetONNXGLMHandle`类中定义了一些方法: 
+   - `load_model_info()`：加载模型信息。
+   - `load_model_and_tokenizer()`：加载模型和分词器。
+   - `llm_stream_generator(**kwargs)`：生成LLM流。
+   - `try_to_import_special_deps(**kwargs)`：尝试导入特殊依赖。
+
+6. 定义了两个函数`predict_no_ui_long_connection`和`predict`，用于获取本地LLM模型的预测函数。
+
+总体来说，该程序文件实现了ChatGLM-ONNX模型的本地处理功能，并提供了相关的方法和函数供其他模块使用。
+
+## [48/67] 请对下面的程序文件做一个概述: request_llm\bridge_chatgpt.py
+
+这个程序文件是一个用于与ChatGPT模型进行对话的桥接程序。它包含了三个函数：
+
+1. predict: 正常对话时使用，具备完备的交互功能，不可多线程。
+2. predict_no_ui：高级实验性功能模块调用，不会实时显示在界面上，参数简单，可以多线程并行，方便实现复杂的功能逻辑。
+3. predict_no_ui_long_connection：在实验过程中发现调用predict_no_ui处理长文档时，和openai的连接容易断掉，这个函数用stream的方式解决这个问题，同样支持多线程。
+
+这些函数使用HTTP请求与ChatGPT API进行通信，并处理返回的结果。其中包含了一些错误处理和日志记录的逻辑。
+
+## [49/67] 请对下面的程序文件做一个概述: request_llm\bridge_chatgpt_website.py
+
+这个程序文件是一个Python脚本，文件名是request_llm/bridge_chatgpt_website.py。它包含了三个函数：
+
+1. predict: 正常对话时使用，具备完备的交互功能，不可多线程
+
+2. predict_no_ui: 高级实验性功能模块调用，不会实时显示在界面上，参数简单，可以多线程并行，方便实现复杂的功能逻辑
+
+3. predict_no_ui_long_connection: 在实验过程中发现调用predict_no_ui处理长文档时，和openai的连接容易断掉，这个函数用stream的方式解决这个问题，同样支持多线程。
+
+这个文件还包含了一些其他的函数和模块导入，用于处理网络请求、错误处理和界面更新。该文件是对话系统的一部分，通过调用OpenAI的API来进行自然语言交互。
+
+## [50/67] 请对下面的程序文件做一个概述: request_llm\bridge_claude.py
+
+该文件是一个Python源代码文件，名为"request_llm\bridge_claude.py"。该文件包含两个主要函数：
+1. "predict_no_ui_long_connection"函数：这个函数用于向chatGPT发送请求并等待回复，以完成对话功能。它支持多线程调用，并使用流方式解决长文档处理时连接容易断开的问题。
+2. "predict"函数：这个函数也用于向chatGPT发送请求并流式获取输出，用于基础的对话功能。它还包含一些额外的参数，用于处理用户点击的按钮等功能。
+
+除了这两个函数之外，该文件还包含了一些辅助函数和配置信息。整体来说，这个文件提供了与chatGPT的交互能力，并支持多线程调用。
+
+## [51/67] 请对下面的程序文件做一个概述: request_llm\bridge_internlm.py
+
+这个程序文件是一个Python脚本，文件名为bridge_internlm.py。
+
+该文件主要包含以下部分：
+
+1. 导入必要的模块和函数，包括transformers、time、threading、importlib等。
+2. 定义了一个`try_to_import_special_deps()`函数，用于导入特殊的依赖项。
+3. 定义了一个`combine_history()`函数，用于组合用户历史和提示，生成完整的提示。
+4. 定义了一个`GetInternlmHandle`类，该类继承自`LocalLLMHandle`类，并使用装饰器`@SingletonLocalLLM`装饰，表示该类只能有一个实例存在。
+5. 在`GetInternlmHandle`类中，定义了一系列方法，包括`load_model_info()`、`try_to_import_special_deps()`、`load_model_and_tokenizer()`和`llm_stream_generator()`，这些方法用于加载模型、导入特殊依赖项以及生成推理结果。
+6. 最后，通过调用`get_local_llm_predict_fns()`函数，获取了`predict_no_ui_long_connection`和`predict`函数。
+
+总体来说，该文件是一个用于处理语言生成模型的桥接代码，提供了加载模型、导入依赖项和生成推理结果的功能。
+
+## [52/67] 请对下面的程序文件做一个概述: request_llm\bridge_jittorllms_llama.py
+
+这个程序文件是一个Python模块，文件名是request_llm\bridge_jittorllms_llama.py。代码主要定义了一个名为GetGLMHandle的类和两个函数predict_no_ui_long_connection和predict。
+
+GetGLMHandle类继承自Process类，并在初始化时创建了一个管道（Pipe），用于进程间通信。该类的主要功能是加载jittorllms模型并提供与模型交互的方法。
+
+predict_no_ui_long_connection函数是一个多线程的方法。它使用GetGLMHandle类创建一个全局的llama_glm_handle对象，并通过调用该对象的stream_chat方法与jittorllms模型进行交互。
+
+predict函数是一个单线程的方法，与predict_no_ui_long_connection类似，它也使用GetGLMHandle类创建一个全局的llama_glm_handle对象，并通过调用该对象的stream_chat方法与jittorllms模型进行交互。不同的是，predict函数还包括了一些界面更新的逻辑。
+
+整个代码文件的功能是加载jittorllms模型并提供与模型交互的方法。
+
+## [53/67] 请对下面的程序文件做一个概述: request_llm\bridge_jittorllms_pangualpha.py
+
+这个程序文件是一个Python脚本，文件名为request_llm\bridge_jittorllms_pangualpha.py。代码使用了transformers库和其他一些工具包，主要是为了使用jittorllms模型进行聊天对话。
+
+该文件定义了一个名为GetGLMHandle的类，该类继承自Process，并在其内部实现了一些方法。该类主要用于启动一个子进程来加载和运行jittorllms模型，并接收聊天查询并返回结果。
+
+除此之外，还定义了一些其他函数，如predict_no_ui_long_connection和predict，用于进行聊天查询并返回结果。这些函数使用全局变量pangu_glm_handle来管理jittorllms模型的加载和运行。
+
+总体而言，该文件是一个将jittorllms模型集成到聊天对话系统中的桥接文件，用于实现多线程和单线程的聊天查询功能。
+
+## [54/67] 请对下面的程序文件做一个概述: request_llm\bridge_jittorllms_rwkv.py
+
+这是一个名为`bridge_jittorllms_rwkv.py`的Python源代码文件。它包含了一些导入的模块和多个函数。这些函数用于与jittorllms通信，实现对话性能。其中包括：
+- `GetGLMHandle`类，该类继承自`Process`，用于处理jittorllms的模型加载和参数请求等任务。
+- `predict_no_ui_long_connection`函数，用于对话请求的多线程方法，可以返回jittorllms的响应。
+- `predict`函数，用于对话请求的单线程方法，可以返回jittorllms的响应，并提供UI更新和历史记录等功能。
+
+## [55/67] 请对下面的程序文件做一个概述: request_llm\bridge_llama2.py
+
+这个源代码文件名为`bridge_llama2.py`，包含以下内容：
+
+1. 导入了一些必要的库和模块，如`transformers`、`toolbox`、`multiprocessing`和`threading`。
+2. 定义了一个全局变量`model_name`，其值为`"LLaMA"`。
+3. 定义了一个全局变量`cmd_to_install`，其值为"`pip install -r request_llm/requirements_chatglm.txt`"。
+4. 定义了一个名为`GetONNXGLMHandle`的类，继承自`LocalLLMHandle`类，并使用了单例模式（`@SingletonLocalLLM`装饰器）。
+5. `GetONNXGLMHandle`类实现了几个方法，包括`load_model_info()`、`load_model_and_tokenizer()`、`llm_stream_generator()`和`try_to_import_special_deps()`。
+6. 定义了两个全局函数`predict_no_ui_long_connection()`和`predict()`，通过调用`get_local_llm_predict_fns()`方法获取。
+7. 文件末尾的部分代码直接调用了`get_local_llm_predict_fns()`方法，并将其返回结果分别赋值给`predict_no_ui_long_connection`和`predict`两个函数对象。
+
+## [56/67] 请对下面的程序文件做一个概述: request_llm\bridge_moss.py
+
+该程序文件名为`bridge_moss.py`，代码主要包括以下内容：
+
+1. 导入了`transformers`、`time`、`threading`、`importlib`等模块。
+2. 定义了一个名为`GetGLMHandle`的类，继承自`Process`。该类用于创建一个子进程，并在子进程中执行一些操作，包括检测依赖、加载参数、运行MOSS等。
+3. 定义了`predict_no_ui_long_connection`和`predict`两个函数，用于预测和生成对话回复。
+4. 定义了一个全局变量`moss_handle`，用于保存MOSS的处理器实例。
+
+总体来说，该文件的主要目的是创建一个子进程，加载MOSS参数，并提供预测和对话回复的方法。
+
+## [57/67] 请对下面的程序文件做一个概述: request_llm\bridge_newbingfree.py
+
+这个文件是Python代码文件，它包含了一个名为`bridge_newbingfree.py`的模块。代码分为三个部分：
+
+第一部分是来自`EdgeGPT.py`的引入声明和一个变量定义。
+
+第二部分是一个名为`NewBingHandle`的类的定义，它是一个子进程，并负责与NewBing进行通信。
+
+第三部分是一些函数定义，用于调用NewBing模型进行预测和交互。
+
+该文件主要实现了与NewBing模型通信的功能，并提供了一个简单的接口，使用户可以与NewBing模型进行交互和获取预测结果。
+
+## [58/67] 请对下面的程序文件做一个概述: request_llm\bridge_qianfan.py
+
+这是一个名为`bridge_qianfan.py`的程序文件，它包含了与千帆大模型平台的通信功能。主要包括以下几个函数和变量：
+
+1. `cache_decorator(timeout)`：缓存装饰器函数，用于缓存函数的执行结果。
+2. `get_access_token()`：获取访问令牌的函数。
+3. `generate_message_payload(inputs, llm_kwargs, history, system_prompt)`：生成聊天消息的载荷函数。
+4. `generate_from_baidu_qianfan(inputs, llm_kwargs, history, system_prompt)`：通过百度千帆平台生成聊天回复的函数。
+5. `predict_no_ui_long_connection(inputs, llm_kwargs, history=[], sys_prompt="", observe_window=[], console_slience=False)`：长连接方式预测的函数。
+6. `predict(inputs, llm_kwargs, plugin_kwargs, chatbot, history=[], system_prompt='', stream = True, additional_fn=None)`：单线程预测的函数。
+
+此外，还定义了一些全局变量和常量，如模型名称`model_name`，超时错误消息`timeout_bot_msg`。
+
+## [59/67] 请对下面的程序文件做一个概述: request_llm\bridge_qwen.py
+
+这个程序文件名为`bridge_qwen.py`，是一个用于与GPT模型进行交互的接口。代码中导入了一些依赖库，包括`transformers`和自定义的一些工具函数和类。程序定义了一个`GetONNXGLMHandle`类，用于处理与本地模型的交互。该类中定义了加载模型信息、加载模型和tokenizer、生成stream、尝试导入特殊依赖等方法。最后，代码调用了`get_local_llm_predict_fns`函数，获取了与GPT模型交互的函数`predict_no_ui_long_connection`和`predict`。整个文件主要是搭建了一个与GPT模型交互的桥梁。
+
+## [60/67] 请对下面的程序文件做一个概述: request_llm\bridge_spark.py
+
+这个程序文件的名称是`request_llm\bridge_spark.py`，主要包含两个函数：`predict_no_ui_long_connection`和`predict`。
+
+`predict_no_ui_long_connection`是一个多线程方法，调用了`toolbox`模块中的`update_ui`和`get_conf`函数，以及`.com_sparkapi`模块中的`SparkRequestInstance`类。该函数接受一些输入参数，然后通过`SparkRequestInstance`类生成响应结果，并将结果逐个返回。
+
+`predict`是一个单线程方法，调用了`toolbox`模块中的`update_ui`函数，以及`.com_sparkapi`模块中的`SparkRequestInstance`类。该函数接受一些输入参数，将输入加入到`chatbot`列表中，并根据需要调用`core_functional`模块中的`handle_core_functionality`函数。然后通过`SparkRequestInstance`类生成响应结果，并将结果逐个返回。最后将响应结果添加到`history`列表中，并通过`yield from`将`chatbot`和`history`的更新结果返回。
+
+这个程序文件的主要功能是根据输入参数生成响应结果，并通过多线程或单线程的方式进行处理。
+
+## [61/67] 请对下面的程序文件做一个概述: request_llm\bridge_stackclaude.py
+
+这是一个Python源代码文件，文件名为request_llm\bridge_stackclaude.py。该文件包含多个模块的导入语句，包括从其他文件导入函数和类、导入标准库和第三方库的模块。文件定义了一个名为`SlackClient`的类，该类用于与Slack API进行交互实现消息发送和接收等功能。文件还定义了一个名为`ClaudeHandle`的类，该类继承自`Process`类，并实现了子进程的运行逻辑。最后，文件还定义了一些辅助函数，用于主进程统一调用。
+
+## [62/67] 请对下面的程序文件做一个概述: request_llm\bridge_tgui.py
+
+这个代码文件是一个名为`bridge_tgui.py`的Python文件。它包含了几个函数和一个异步的`run`协程函数。这些函数包括：
+- `random_hash()`：生成一个随机哈希值的函数。
+- `run()`：异步函数，用于向Websocket服务器发送消息并接收回复。
+- `predict()`：用于向ChatGPT发送输入并获取输出的函数。在获取输出的过程中，会不断更新对话界面。
+- `predict_no_ui_long_connection()`：类似于`predict()`函数，但在获取输出时不会更新对话界面。
+
+这个代码文件还导入了一些模块和函数，如`asyncio`、`json`、`string`等。
+
+## [63/67] 请对下面的程序文件做一个概述: request_llm\chatglmoonx.py
+
+该文件是一个用于 ChatGLM 模型推理的 Python 程序。它包含了一个名为 ChatGLMModel 的类，该类用于加载和运行 ChatGLM 模型。另外，还有一个名为 ChatGLMTokenizer 的类，用于对文本进行编码和解码。整个文件的功能是通过加载 ChatGLM 模型并使用 ChatGLMTokenizer 对输入数据进行预处理和解析，然后生成对应的响应文本。该程序还提供了一些辅助函数，例如 chat_template 和 process_response，用于生成对话模板和处理生成的响应文本。
+
+## [64/67] 请对下面的程序文件做一个概述: request_llm\com_sparkapi.py
+
+这段代码是一个用于生成请求的Python模块。它提供了一些类和函数来生成网络请求的URL，并通过WebSocket与服务器进行通信。主要功能包括：
+
+1. 类 `Ws_Param`：接收APPID、APIKey、APISecret和URL等参数，并生成用于鉴权的URL。
+2. 类 `SparkRequestInstance`：初始化一些参数，并提供一个生成请求的方法。该方法使用WebSocket与服务器建立连接，发送请求并接收响应。
+3. 函数 `generate_message_payload`：生成消息负载的函数，用于生成请求中的消息内容。
+4. 函数 `gen_params`：使用APPID、输入、历史记录和系统提示等参数生成请求参数。
+
+除此之外，还有一些辅助函数和变量，用于处理时间戳、加密算法等。整体来说，该代码模块用于生成请求并与服务器进行通信，实现了与Spark API的交互功能。
+
+## [65/67] 请对下面的程序文件做一个概述: request_llm\edge_gpt_free.py
+
+该文件是一个Python源代码文件，名为`edge_gpt_free.py`。代码文件包含了一些导入模块和一些全局变量的定义。此外，还定义了几个类和函数来处理请求和会话。代码文件中包含了一些用于HTTP请求的头部信息和上下文参数。其中的`ConversationStyle`类是一个枚举类，定义了三种对话样式：creative、balanced和precise。代码文件还包含了一个`_ChatHubRequest`类和一个`_Conversation`类，用于处理请求和会话操作。`_Conversation`类有一个静态方法`create`用于创建一个异步会话对象。
+
+## [66/67] 请对下面的程序文件做一个概述: request_llm\local_llm_class.py
+
+这个文件名为`local_llm_class.py`的代码文件定义了一个名为`LocalLLMHandle`的类，它继承自`Process`类。这个类负责处理本地机器学习模型的请求和响应。它还定义了一个装饰器`SingletonLocalLLM`，用于确保只有一个实例被创建。该文件还包含其他一些辅助方法和函数，用于加载模型、处理依赖关系、生成响应等。
+
+## 用一张Markdown表格简要描述以下文件的功能。根据以上分析，用一句话概括程序的整体功能。
+
+| 文件 | 功能 |
 | --- | --- |
-| crazy_functions\谷歌检索小助手.py | 提供谷歌学术搜索页面中相关文章的元数据信息。 |
-| crazy_functions\高级功能函数模板.py | 使用Unsplash API发送相关图片以回复用户的输入。 |
-| request_llm\bridge_all.py | 基于不同LLM模型进行对话。 |
-| request_llm\bridge_chatglm.py | 使用ChatGLM模型生成回复，支持单线程和多线程方式。 |
-| request_llm\bridge_chatgpt.py | 基于GPT模型完成对话。 |
-| request_llm\bridge_jittorllms_llama.py | 使用JittorLLMs模型完成对话，支持单线程和多线程方式。 |
-| request_llm\bridge_jittorllms_pangualpha.py | 使用JittorLLMs模型完成对话，基于多进程和多线程方式。 |
-| request_llm\bridge_jittorllms_rwkv.py | 使用JittorLLMs模型完成聊天功能，提供包括历史信息、参数调节等在内的多个功能选项。 |
-| request_llm\bridge_moss.py | 加载Moss模型完成对话功能。 |
-| request_llm\bridge_newbing.py | 使用Newbing聊天机器人进行对话，支持单线程和多线程方式。 |
-| request_llm\bridge_newbingfree.py | 基于Bing chatbot API实现聊天机器人的文本生成功能。 |
-| request_llm\bridge_stackclaude.py | 基于Slack API实现Claude与用户的交互。 |
-| request_llm\bridge_tgui.py | 通过websocket实现聊天机器人与UI界面交互。 |
-| request_llm\edge_gpt.py | 调用Bing chatbot API提供聊天机器人服务。 |
-| request_llm\edge_gpt_free.py | 实现聊天机器人API，采用aiohttp和httpx工具库。 |
-| request_llm\test_llms.py | 对llm模型进行单元测试。 |
-| 程序整体功能 | 实现不同种类的聊天机器人，可以根据输入进行文本生成。 |
+| check_proxy.py | 检查代理是否有效，并获取代理的地理位置信息。 |
+| colorful.py | 在终端中输出彩色的文本。 |
+| config.py | 配置程序的参数和选项。 |
+| config_private.py | 包含不同API的相关配置信息。 |
+| core_functional.py | 包含核心功能的描述和处理函数。 |
+| cradle.py | 用于解析项目源代码、对话历史存档、批量翻译PDF文档等功能。 |
+| cradle2.py | 可能是cradle功能的改进版本或者拓展实现。 |
+| crazy_functional.py | 提供各种功能函数和工具，如数据分批处理、命令行参数解析等。 |
+| main.py | 搭建一个交互界面，提供问答机器人和其他高级功能。 |
+| multi_language.py | 多语言翻译工具，支持翻译源代码和其他文本。 |
+| toolbox.py | 提供一些实用函数和装饰器，帮助实现常用功能。 |
+| chatglm微调工具.py | 进行微调数据集生成的工具。 |
+| crazy_utils.py | 提供一些实用函数，如输入裁剪、热更新请求等。 |
+| Langchain知识库.py | 知识库问答和读取知识库的功能。 |
+| Latex全文润色.py | 对Latex文件进行全文润色和纠错的功能。 |
+| Latex全文翻译.py | 对Latex项目进行全文翻译的功能。 |
+| crazy_functions\Latex输出PDF结果.py                          | 处理Latex项目，提供输出PDF的功能              |
+| crazy_functions\__init__.py                                 | 初始化模块和导入其他函数和类                    |
+| crazy_functions\下载arxiv论文翻译摘要.py                        | 下载arxiv论文，进行翻译和摘要提取                |
+| crazy_functions\交互功能函数模板.py                            | 提供交互功能的函数模板                           |
+| crazy_functions\代码重写为全英文_多线程.py                       | 将代码重写为全英文，使用多线程处理                |
+| crazy_functions\命令行助手.py                                 | 提供命令行助手功能，与用户交互，并执行相应操作       |
+| crazy_functions\图片生成.py                                   | 生成图片，使用OpenAI的API进行图像生成              |
+| crazy_functions\对话历史存档.py                                | 存档和读取对话历史记录的功能                       |
+| crazy_functions\总结word文档.py                                | 对word文档进行总结和处理                           |
+| crazy_functions\总结音视频.py                                  | 对音频和视频进行总结和处理                         |
+| crazy_functions\批量Markdown翻译.py                            | 批量翻译Markdown文件的功能                        |
+| crazy_functions\批量总结PDF文档.py                              | 批量总结PDF文档的功能                            |
+| crazy_functions\批量总结PDF文档pdfminer.py                     | 使用pdfminer解析pdf文件，进行文本提取和处理         |
+| crazy_functions\批量翻译PDF文档_多线程.py                        | 批量翻译PDF文档的功能，使用多线程处理               |
+| crazy_functions\数学动画生成manim.py                           | 生成数学动画的功能，使用manim库                   |
+| crazy_functions\理解PDF文档内容.py                            | 解析PDF文件内容，提取关键信息                      |
+| crazy_functions\生成函数注释.py             | 为函数生成注释文档的功能                                       |
+| crazy_functions\联网的ChatGPT.py              | 实现联网的ChatGPT对话功能                                     |
+| crazy_functions\联网的ChatGPT_bing版.py        | 使用Bing搜索引擎实现的联网ChatGPT对话功能                        |
+| crazy_functions\虚空终端.py                  | 提供虚空终端的功能，处理用户意图与操作                       |
+| crazy_functions\解析JupyterNotebook.py     | 解析Jupyter Notebook文件的功能，提取代码块                    |
+| crazy_functions\解析项目源代码.py           | 解析项目源代码文件的功能，进行整体项目分析                     |
+| crazy_functions\询问多个大语言模型.py        | 可同时向多个大语言模型进行问答的功能                           |
+| crazy_functions\语音助手.py                  | 实现语音助手的功能，执行音频和文字转换                        |
+| crazy_functions\读文章写摘要.py              | 读取文章并生成摘要的功能                                       |
+| crazy_functions\谷歌检索小助手.py              | 使用谷歌搜索引擎实现的文章检索功能                              |
+| crazy_functions\辅助功能.py                  | 提供一些辅助功能，如猜你想问和清除缓存                          |
+| crazy_functions\高级功能函数模板.py          | 提供高级功能函数的模板，具备界面刷新、错误捕获等功能            |
+| request_llm\bridge_all.py                 | 处理多个LLM模型通用接口，并提供相应的预测函数                  |
+| request_llm\bridge_chatglm.py             | 对接ChatGLM模型的通信接口，实现对话生成功能                   |
+| request_llm\bridge_chatglmft.py           | 对接ChatGLMFT模型的通信接口，实现对话生成功能                  |
+| request_llm\bridge_chatglmonnx.py         | 对接ChatGLM-ONNX模型的通信接口，实现本地模型句柄的功能         |
+| request_llm\bridge_chatgpt.py           | 提供与ChatGPT模型进行对话的功能                                |
+| request_llm\bridge_chatgpt_website.py   | 提供与ChatGPT模型进行对话的功能，用于网站界面集成                |
+| request_llm\bridge_claude.py            | 提供与chatGPT模型进行对话的桥接程序，支持长连接方式              |
+| request_llm\bridge_internlm.py          | 提供与神经语言模型进行交互的功能                                |
+| request_llm\bridge_jittorllms_llama.py  | 提供与JittorLLMs和Llama2模型进行交互的功能                      |
+| request_llm\bridge_jittorllms_pangualpha.py | 提供与JittorLLMs和PanguAlpha模型进行交互的功能                 |
+| request_llm\bridge_jittorllms_rwkv.py   | 提供与JittorLLMs和网站对话引擎RWKV进行交互的功能                |
+| request_llm\bridge_llama2.py            | 提供与LLaMA模型进行交互的功能                                  |
+| request_llm\bridge_moss.py              | 提供与MOSS模型进行交互的功能                                    |
+| request_llm\bridge_newbingfree.py       | 提供与NewBingFree模型进行交互的功能                             |
+| request_llm\bridge_qianfan.py           | 提供与QianFan模型进行交互的功能                                 |
+| request_llm\bridge_qwen.py              | 提供与Qwen模型进行交互的功能                                    |
+| request_llm\bridge_spark.py             | 提供与Spark模型进行交互的功能                                   |
+| request_llm\bridge_stackclaude.py       | 提供与StackClaude模型进行交互的功能                             |
+| request_llm\bridge_tgui.py              | 提供与TGUI模型进行交互的功能                                    |
+| request_llm\chatglmoonx.py              | 提供 ChatGLM 模型推理功能                                     |
+| request_llm\com_sparkapi.py     | 提供了与多个语言模型进行交互的综合文本处理和人机对话框架，并提供了与网站集成、长连接和特定模型的桥接程序 |
+| request_llm\edge_gpt_free.py   | 处理请求和会话，包括定义会话样式、处理HTTP请求头部信息和上下文参数等 |
+| request_llm\local_llm_class.py | 处理本地机器学习模型的请求和响应，包括加载模型、处理依赖关系等 |
+
+根据以上分析，程序的整体功能是提供一个综合的文本处理和人机对话框架，支持与多个语言模型进行交互，并提供了与网站集成、长连接和特定模型的桥接程序，同时还包括处理请求和会话的功能，以及处理本地机器学习模型的请求和响应功能。
 
 
 
