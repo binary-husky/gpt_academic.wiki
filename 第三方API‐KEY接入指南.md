@@ -65,9 +65,15 @@ $ SERVER_PORT=18080 ./freechatgpt
 
 
 
-## 例子3. 
+## 例子3.  zeroai
 
-请第三方提交示例（+qq 505030475）
+```
+LLM_MODEL = "gpt-3.5-turbo"
+
+API_KEY = 'sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
+API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "https://api.zeroai.link/v1/chat/completions"}
+```
+
 
 ## 例子4. 
 
