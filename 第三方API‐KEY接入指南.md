@@ -7,7 +7,7 @@
 
 # 一、格式解释
 
-## 【如果api-key符合官方格式或azure格式】
+### 1. 如果api-key符合官方格式或azure格式
 解释：apikey满足openai或者azure官方格式
 
 ```
@@ -20,7 +20,7 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.y
 API_ORG = ""
 ```
 
-## 【如果api-key不符合官方格式】
+### 2. 如果api-key不符合官方格式
 解释：apikey不满足官方格式或azure格式
 
 ```
@@ -33,7 +33,7 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.y
 
 # 二、举例
 
-## 例1. 第三方接口（API2D）
+### 例1. 第三方接口（API2D）
 
 ```
 LLM_MODEL = "gpt-3.5-turbo"
@@ -43,7 +43,7 @@ CUSTOM_API_KEY_PATTERN = "fk[a-zA-Z0-9]{6}-[a-zA-Z0-9]{32}$"
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://openai.api2d.net/v1/chat/completions"}
 ```
 
-## 例2： fakeopen
+### 例2： fakeopen
 
 ```
 API_KEY                = "fk-77ZFXnp2DMjJm9609uI54zNwFrzqf77-UM1kAHIhoqk"
@@ -52,7 +52,7 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "https://ai.fa
 ```
 
 
-## 例3.  zeroai
+### 例3.  zeroai
 
 ```
 LLM_MODEL = "gpt-3.5-turbo"
@@ -63,7 +63,7 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "https://api.z
 
 
 
-## 特例. ChatGPT-to-API
+### 特例. ChatGPT-to-API
 
 接入ChatGPT-to-API （需要将模型切换到chatgpt_website）
 ```
