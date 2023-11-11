@@ -51,7 +51,19 @@ CUSTOM_API_KEY_PATTERN = "fk-77ZFXnp2DMjJm9609uI54zNwFrzqf77-UM1kAHIhoqk"
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "https://ai.fakeopen.com/v1/chat/completions"}
 ```
 
-## 例3. ChatGPT-to-API
+
+## 例3.  zeroai
+
+```
+LLM_MODEL = "gpt-3.5-turbo"
+
+API_KEY = 'sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
+API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "https://api.zeroai.link/v1/chat/completions"}
+```
+
+
+
+## 特例. ChatGPT-to-API
 
 接入ChatGPT-to-API （需要将模型切换到chatgpt_website）
 ```
@@ -70,19 +82,4 @@ socks5://127.0.0.1:18890
 $ SERVER_PORT=18080 ./freechatgpt
 ```
 
-
-
-## 例子3.  zeroai
-
-```
-LLM_MODEL = "gpt-3.5-turbo"
-
-API_KEY = 'sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
-API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "https://api.zeroai.link/v1/chat/completions"}
-```
-
-
-## 例子4. 
-
-请第三方提交示例（+qq 505030475）
 
