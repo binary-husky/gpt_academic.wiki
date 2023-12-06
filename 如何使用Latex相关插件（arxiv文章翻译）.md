@@ -11,7 +11,7 @@
 
 # 其他操作系统（方法2-非常熟悉linux的大师级用户）
 
-1. 使用任意方法（非docker）安装本项目
+1. 使用任意方法（非docker方法）安装本项目
 2. 安装Texlive
 3. 确保pdflatex在PATH环境变量中（一般会第2步自动完成）
 4. 请想办法合法获取以下字体，并复制到Latex的字体目录`/usr/local/texlive/2023/texmf-dist/fonts/truetype`
