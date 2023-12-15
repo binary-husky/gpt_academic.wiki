@@ -37,6 +37,7 @@ services:
     command: >
       bash -c "python3 -u main.py"
 ```
+
 4. 请想办法合法获取以下字体，并复制到Latex的字体目录`/usr/local/texlive/2023/texmf-dist/fonts/truetype`
 ```
 MSYHBD.TTC  SIMLI.TTF  msyh.ttc simfang.ttf  simkai.ttf  SIMYOU.TTF  msyhbd.ttc  simhei.ttf   simsun.ttc
