@@ -14,6 +14,7 @@
 1. 使用任意方法安装本项目
 2. 安装Texlive
 3. 确保pdflatex在PATH环境变量中（一般会第2步自动完成）
+
 如果使用docker方法安装该项目，请对额外LaTex目录进行正确映射，以no_local的docker-compose.yml为例
 ```
 version: '3'
