@@ -16,7 +16,7 @@
 3. 确保pdflatex在PATH环境变量中（一般会第2步自动完成）
 
 > 
-> 如果使用docker安装,且希望使用主机的Latex程序，请对额外LaTex目录进行正确映射，以no_local的docker-compose.yml为例
+> 如果使用docker安装，且希望使用主机的Latex程序，请对额外LaTex目录进行正确映射，以no_local的docker-compose.yml为例
 > ```
 > version: '3'
 > services:
