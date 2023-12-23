@@ -46,7 +46,7 @@ API_KEY = 'sk-LE3UOWZlIEJgQb5x6c23Fb72083d4256A4A3162e70Fb861c'
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "https://orisound.cn/v1/chat/completions"}
 ```
 
-### 例. 第三方接口（API2D）
+### 例. 第三方接口 API2D
 
 ```python
 LLM_MODEL = "gpt-3.5-turbo"
@@ -56,7 +56,7 @@ CUSTOM_API_KEY_PATTERN = "fk[a-zA-Z0-9]{6}-[a-zA-Z0-9]{32}$"
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://openai.api2d.net/v1/chat/completions"}
 ```
 
-### 例： fakeopen
+### 例：第三方接口 fakeopen
 
 ```python
 API_KEY                = "fk-77ZFXnp2DMjJm9609uI54zNwFrzqf77-UM1kAHIhoqk"
@@ -65,7 +65,7 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "https://ai.fa
 ```
 
 
-### 例.  zeroai
+### 例. 第三方接口 zeroai
 
 ```python
 LLM_MODEL = "gpt-3.5-turbo"
