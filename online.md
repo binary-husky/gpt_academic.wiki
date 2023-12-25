@@ -30,6 +30,7 @@
 3. 访问对Contributors开放的免费**测试服务器**🆓：请加入开发者QQ群`610599535`（限开发者）获取测试服务器的访问权限。 📧
 >
 > ⚠️测试服务器会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。
+> ☁️本服务受益于[硅云](https://www.vpsor.cn/?userCode=yh25286/)的赞助
 > 
 <div align="center">
 <img src="https://github.com/binary-husky/gpt_academic/assets/96192199/a0e7ea72-9e43-4e0d-a07c-df4d4dac70b0.png" width="700" height="100">
