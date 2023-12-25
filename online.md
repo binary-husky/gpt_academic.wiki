@@ -19,7 +19,7 @@
 >
 > 🚀所有付费服务都会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。
 > 
-> 🌐如遇到不稳定的问题，请随时到issue区反馈，或[QQ或微信](https://auth.gpt-academic.top/)联系我们。
+> 🌐如遇到不稳定的问题，请随时到issue区反馈，或[QQ群925365219或微信wx_sayounara](https://auth.gpt-academic.top/)联系我们。
 >
 <div align="center">
 <img src="https://github.com/binary-husky/gpt_academic/assets/96192199/97586eb5-fbdd-478d-bbdf-16bdb4e6397b.png" width="700" height="140">
