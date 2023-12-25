@@ -32,8 +32,7 @@
 > 🚀测试服务器会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。
 >
 > ☁️本服务受益于[硅云](https://www.vpsor.cn/?userCode=yh25286/)的赞助
-> 
-> 🕊️本服务OPENAI API由[Aihubmix](https://aihubmix.com/register?aff=X4P9)提供
+
 
 <div align="center">
 <img src="https://github.com/binary-husky/gpt_academic/assets/96192199/a0e7ea72-9e43-4e0d-a07c-df4d4dac70b0.png" width="700" height="100">
