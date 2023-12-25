@@ -4,7 +4,7 @@
 >
 > ⚠️请您打开此页面后务必点击上方的“复制空间”（Duplicate Space）按钮！使用时，先在输入框填入API-KEY然后回车。
 >
-> ⚠️Huggingface版本会**迟滞**于`master`分支
+> 🌐Huggingface版本会**迟滞**于`master`分支
 >
 
 <div align="center">
@@ -15,11 +15,11 @@
 
 2. 当您不方便本地部署本项目时，可通过使用我们的**官方付费服务**支持我们的开发💻：https://auth.gpt-academic.top/
 >
-> ⚠️部分服务提供GPT4，GPT4V和阿里云实时语音服务。
+> 🛸部分服务提供GPT4，GPT4V和阿里云实时语音服务。
 >
-> ⚠️所有付费服务都会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。
+> 🚀所有付费服务都会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。
 > 
-> ⚠️如遇到不稳定的问题，请随时到issue区反馈，或[QQ或微信](https://auth.gpt-academic.top/)联系我们。
+> 🌐如遇到不稳定的问题，请随时到issue区反馈，或[QQ或微信](https://auth.gpt-academic.top/)联系我们。
 >
 <div align="center">
 <img src="https://github.com/binary-husky/gpt_academic/assets/96192199/97586eb5-fbdd-478d-bbdf-16bdb4e6397b.png" width="700" height="140">
@@ -29,10 +29,12 @@
 
 3. 访问对Contributors开放的免费**测试服务器**🆓：请加入开发者QQ群`610599535`（限开发者）获取测试服务器的访问权限。 📧
 >
-> ⚠️测试服务器会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。
+> 🚀测试服务器会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。
 >
 > ☁️本服务受益于[硅云](https://www.vpsor.cn/?userCode=yh25286/)的赞助
 > 
+> 本服务OPENAI API由[Aihubmix](https://aihubmix.com/register?aff=X4P9)🕊️提供
+
 <div align="center">
 <img src="https://github.com/binary-husky/gpt_academic/assets/96192199/a0e7ea72-9e43-4e0d-a07c-df4d4dac70b0.png" width="700" height="100">
 </div>
