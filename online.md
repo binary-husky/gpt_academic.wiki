@@ -19,6 +19,8 @@
 >
 > 🚀所有付费服务都会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。
 > 
+> ☁️本服务受益于[硅云](https://www.vpsor.cn/?userCode=yh25286/)的服务
+> 
 > 🌐如遇到不稳定的问题，请随时到issue区反馈，或[QQ群925365219或微信wx_sayounara](https://auth.gpt-academic.top/)联系我们。
 >
 <div align="center">
