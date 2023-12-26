@@ -1,12 +1,13 @@
 # GPT-Academic Online Services 🌐
 
-1. **Huggingface** 空间（需API KEY）: https://qingxu98-gpt-academic.hf.space/ 或 https://huggingface.co/spaces/qingxu98/gpt-academic
+1. **Huggingface** 空间（需API KEY）: https://qingxu98-gpt-academic.hf.space/
 
     >
-    > ⚠️请您打开此页面后务必点击上方的“复制空间”（Duplicate Space）按钮！使用时，先在输入框填入API-KEY然后回车。Please make sure to click the "Duplicate Space" button after opening this page!
+    > ⚠️请您打开此页面后务必点击上方的“复制空间”（Duplicate Space）按钮！使用时，先在输入框填入API-KEY然后回车。Please make sure to click the "Duplicate Space" button after opening this page! https://huggingface.co/spaces/qingxu98/gpt-academic
     >
     > 🌐 Huggingface版本会**迟滞**于`master`分支。 The Huggingface version will **lag** behind the `master` branch. 
     >
+
 
 <div align="center">
 <img src="https://github.com/binary-husky/gpt_academic/assets/96192199/c46ec23d-1b35-4b97-8c73-fa09142ec146" height="300">
