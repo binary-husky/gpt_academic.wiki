@@ -9,7 +9,7 @@
     >
 
 <div align="center">
-<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/9fd04143-93db-4c81-80d0-678605377229.png" width="700" height="140">
+<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/a0e7ea72-9e43-4e0d-a07c-df4d4dac70b0.png" width="700" height="100">
 </div>
 
 ---
@@ -25,8 +25,9 @@
     > 
     > 🌐如遇到不稳定的问题，请随时到issue区反馈，或[QQ群925365219或微信wx_sayounara](https://auth.gpt-academic.top/)联系我们。In case of instability issues, please contact us with email `505030475@qq.com`.
     >
+
 <div align="center">
-<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/97586eb5-fbdd-478d-bbdf-16bdb4e6397b.png" width="700" height="140">
+<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/a0e7ea72-9e43-4e0d-a07c-df4d4dac70b0.png" width="700" height="100">
 </div>
 
 ---
