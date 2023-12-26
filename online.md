@@ -9,7 +9,7 @@
     >
 
 <div align="center">
-<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/a0e7ea72-9e43-4e0d-a07c-df4d4dac70b0.png" width="700" height="100">
+<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/c46ec23d-1b35-4b97-8c73-fa09142ec146" height="300">
 </div>
 
 ---
@@ -27,7 +27,7 @@
     >
 
 <div align="center">
-<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/a0e7ea72-9e43-4e0d-a07c-df4d4dac70b0.png" width="700" height="100">
+<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/533131bc-96fd-497c-b3cf-f4cf4b921d99" height="300">
 </div>
 
 ---
@@ -40,5 +40,5 @@
     > ☁️本服务受益于[硅云](https://www.vpsor.cn/?userCode=yh25286/)的赞助。This service benefits from [Silicon Cloud](https://www.vpsor.cn/?userCode=yh25286/)'s sponsorship.
 
 <div align="center">
-<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/a0e7ea72-9e43-4e0d-a07c-df4d4dac70b0.png" width="700" height="100">
+<img src="https://github.com/binary-husky/gpt_academic/assets/96192199/21278071-650c-404e-85db-1b32f16e5eb2" height="300">
 </div>
