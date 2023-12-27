@@ -33,7 +33,7 @@
 
 ---
 
-3. 访问对Contributors开放的免费**测试服务器**：请加入开发者QQ群`610599535`（仅限开发者）获取测试服务器（ https://test.hyper-ai.top ）的访问权限。Access to the free **testing server** open for Contributors. 📧
+3. 访问对Contributors开放的免费**测试服务器**：请加入开发者QQ群`610599535`（仅限开发者）获取测试服务器的访问权限。Access to the free **testing server** open for Contributors. 📧
 
     >
     > 🚀测试服务器会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。The testing server will **track** the `frontier` development branch.
