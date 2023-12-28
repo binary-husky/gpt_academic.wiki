@@ -86,7 +86,3 @@ $ cat proxies.txt
 socks5://127.0.0.1:18890
 $ SERVER_PORT=18080 ./freechatgpt
 ```
-
-### 第三方代理商统计表（既不可靠，也不完整，所有人都可编辑，其中可能存在不实信息，请擦亮眼睛自行辨别）
-
-https://docs.qq.com/sheet/DVW9nRUl6T2tWcG5O
