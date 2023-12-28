@@ -38,14 +38,6 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.y
 
 # 二、举例
 
-### 例. 第三方接口 aihubmix
-
-```python
-LLM_MODEL = "gpt-4-vision-preview"
-API_KEY = 'sk-LE3UOWZlIEJgQb5x6c23Fb72083d4256A4A3162e70Fb861c'
-API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions": "https://orisound.cn/v1/chat/completions"}
-```
-
 ### 例. 第三方接口 API2D
 
 ```python
@@ -95,4 +87,6 @@ socks5://127.0.0.1:18890
 $ SERVER_PORT=18080 ./freechatgpt
 ```
 
+### 第三方代理商统计表（既不可靠，也不完整，其中可能存在不实信息，请擦亮眼睛自行辨别）
 
+![image](https://github.com/binary-husky/gpt_academic/assets/96192199/4207594f-fcb9-4a60-9c1b-f7c8e80d8913)
