@@ -14,7 +14,7 @@ Welcome to the gpt_academic wiki!
 
 ### 5 其他常见问题
 * [GPT‐Academic项目自译解报告](https://github.com/binary-husky/gpt_academic/wiki/GPT%E2%80%90Academic%E9%A1%B9%E7%9B%AE%E8%87%AA%E8%AF%91%E8%A7%A3%E6%8A%A5%E5%91%8A)
-* [online](https://github.com/binary-husky/gpt_academic/wiki/online)
+* [通过订阅在线服务支持我们](https://github.com/binary-husky/gpt_academic/wiki/online)
 * [云服务器远程部署指南](https://github.com/binary-husky/gpt_academic/wiki/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%BF%9C%E7%A8%8B%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97)
 * [代理软件问题的新手解决方法（方法只适用于新手）](https://github.com/binary-husky/gpt_academic/wiki/%E4%BB%A3%E7%90%86%E8%BD%AF%E4%BB%B6%E9%97%AE%E9%A2%98%E7%9A%84%E6%96%B0%E6%89%8B%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95%EF%BC%88%E6%96%B9%E6%B3%95%E5%8F%AA%E9%80%82%E7%94%A8%E4%BA%8E%E6%96%B0%E6%89%8B%EF%BC%89)
 * [使用WSL2部署](https://github.com/binary-husky/gpt_academic/wiki/%E4%BD%BF%E7%94%A8WSL2%E9%83%A8%E7%BD%B2)
