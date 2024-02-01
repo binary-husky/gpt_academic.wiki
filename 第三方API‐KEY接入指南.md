@@ -19,6 +19,22 @@ flowchart LR
 
 # 一、格式解释
 
+
+```mermaid
+flowchart LR
+    A["api-key"]
+    A --> D1["情况1：符合官方格式或azure格式"] 
+    D1 --> API_KEY --> B1["OpenAI的秘钥"]
+    D1 --> API_URL_REDIRECT --> B2["终结点Endpoint的重新定向"]
+    A --> D2["情况2：不符合官方格式或azure格式"]
+    D2 --> API_KEY
+    D2 --> API_URL_REDIRECT
+    D2 --> CUSTOM_API_KEY_PATTERN --> Bx2["API_KEY的正则表达式，或者重复填写一遍API_KEY亦可"]
+    D2 --> D3["API_ORG"] --> Bx3["极少数情况下，openai的官方KEY需要伴随组织编码"]
+    D1 --> D3["API_ORG"]
+```
+
+
 ### 1. 如果api-key符合官方格式或azure格式
 解释：apikey满足openai或者azure官方格式
 
