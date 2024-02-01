@@ -30,6 +30,14 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.y
 # 极少数情况下，openai的官方KEY需要伴随组织编码（格式如org-xxxxxxxxxxxxxxxxxxxxxxxx）使用
 API_ORG = ""
 ```
+```mermaid
+flowchart LR
+    A["配置选项"]
+    A --> D1["API_KEY"] --> B1["OpenAI的秘钥"]
+    A --> D2["API_URL_REDIRECT"] --> B2["终结点Endpoint的重新定向"]
+    A --> D3["API_ORG"] --> B3["极少数情况下，openai的官方KEY需要伴随组织编码"]
+```
+
 
 ```yml
 # （通过修改docker-compose.yml）
