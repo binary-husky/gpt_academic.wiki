@@ -30,6 +30,7 @@ API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.y
 # 极少数情况下，openai的官方KEY需要伴随组织编码（格式如org-xxxxxxxxxxxxxxxxxxxxxxxx）使用
 API_ORG = ""
 ```
+
 ```mermaid
 flowchart LR
     A["配置选项"]
@@ -73,6 +74,14 @@ LLM_MODEL = "gpt-3.5-turbo"
 API_KEY = 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
 CUSTOM_API_KEY_PATTERN = "用于匹配异形APIKEY的正则表达式"
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.yyyy.zzzz/v1/chat/completions"}
+```
+
+```mermaid
+flowchart LR
+    A["配置选项"]
+    A --> D1["API_KEY"] --> B1["OpenAI的秘钥"]
+    A --> D2["CUSTOM_API_KEY_PATTERN"] --> B2["API_KEY的正则表达式，或者重复填写一遍API_KEY亦可"]
+    A --> D3["API_URL_REDIRECT"] --> B3["终结点Endpoint的重新定向"]
 ```
 
 ```yml
