@@ -38,6 +38,8 @@ flowchart LR
 ### 1. 如果api-key符合官方格式或azure格式
 解释：apikey满足openai或者azure官方格式
 
+- 修改config.py或config_private.py
+
 ```python
 # （通过修改config.py或config_private.py）
 LLM_MODEL = "gpt-3.5-turbo"
@@ -55,6 +57,7 @@ flowchart LR
     A --> D3["API_ORG"] --> B3["极少数情况下，openai的官方KEY需要伴随组织编码"]
 ```
 
+- 或者修改docker-compose.yml
 
 ```yml
 # （通过修改docker-compose.yml）
