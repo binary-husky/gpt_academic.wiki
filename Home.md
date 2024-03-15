@@ -27,6 +27,7 @@ Welcome to the gpt_academic wiki!
 * [接入微软Azure云服务](https://github.com/binary-husky/gpt_academic/wiki/%E6%8E%A5%E5%85%A5%E5%BE%AE%E8%BD%AFAzure%E4%BA%91%E6%9C%8D%E5%8A%A1)
 * [欢迎查看本项目Wiki](https://github.com/binary-husky/gpt_academic/wiki/%E6%AC%A2%E8%BF%8E%E6%9F%A5%E7%9C%8B%E6%9C%AC%E9%A1%B9%E7%9B%AEWiki)
 * [特殊网络环境配置](https://github.com/binary-husky/gpt_academic/wiki/%E7%89%B9%E6%AE%8A%E7%BD%91%E7%BB%9C%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+* [接入copilot‐gpt4‐service](https://github.com/binary-husky/gpt_academic/wiki/%E6%8E%A5%E5%85%A5copilot%E2%80%90gpt4%E2%80%90service)
 * [第三方API‐KEY接入指南](https://github.com/binary-husky/gpt_academic/wiki/%E7%AC%AC%E4%B8%89%E6%96%B9API%E2%80%90KEY%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
 * [适配RWKV Runner](https://github.com/binary-husky/gpt_academic/wiki/%E9%80%82%E9%85%8DRWKV-Runner)
 * [项目配置说明](https://github.com/binary-husky/gpt_academic/wiki/%E9%A1%B9%E7%9B%AE%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
