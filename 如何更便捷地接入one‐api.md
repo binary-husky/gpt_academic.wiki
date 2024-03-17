@@ -9,6 +9,9 @@
 
 ## 第1步：one-api中查看模型的名字，如"mixtral-8x7b"
 
+![image](https://github.com/binary-husky/gpt_academic/assets/96192199/c8fd774d-7a45-4f9f-9430-2ac3e4dc5bf0)
+
+
 ## 第2步：填写config
 
 ```mermaid
