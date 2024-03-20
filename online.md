@@ -26,7 +26,7 @@
     > 
     > 🌐如遇到不稳定的问题，请随时到issue区反馈，或[QQ群925365219或微信wx_sayounara](https://auth.gpt-academic.top/)联系我们。In case of instability issues, please contact us with email `505030475@qq.com`.
     >
-    > ⚠️本项目[Contributors](https://github.com/binary-husky/gpt_academic/graphs/contributors)加QQ群925365219免费获取订阅服务使用权限（欢迎通过Pull Requests成为本项目Contributors！）
+    > ⚠️本项目[Contributors](https://github.com/binary-husky/gpt_academic/graphs/contributors)加QQ群925365219免费获取订阅服务使用权限（欢迎通过Pull Requests成为本项目Contributors！） Contributors of this project can send email to `505030475@qq.com` to receive free access to subscription services (welcome to become contributors of this project through Pull Requests!).
     >
 
 
