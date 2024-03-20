@@ -18,7 +18,7 @@
 2. 当您不方便在自己的工作站或服务器上部署本项目时，亦可通过使用我们的**官方订阅服务**的方式，支持项目的开发与维护💻：https://auth.gpt-academic.top/ 。 If it is inconvenient for you to deploy the project on your own workstation or server, you can also support the development and maintenance of the project by using our **official paid service** 💻
 
     >
-    > 🛸提供GPT4，GPT4V和阿里云实时语音服务。Provides GPT4, GPT4V, and Alibaba Cloud real-time voice services.
+    > 🛸提供GPT4，GLM4，GPT4V和阿里云实时语音服务。Provides GPT4, GPT4V, and Alibaba Cloud real-time voice services.
     >
     > 🚀所有订阅服务都会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。 All paid services will **track** the `frontier` development branch.
     > 
@@ -36,7 +36,7 @@
 3. 访问对Contributors开放的免费**测试服务器**：请加入开发者QQ群`610599535`（限开发者）获取[测试服务器](http://111.36.208.22:12311/)的访问权限。Access to the free **testing server** open for Contributors. 📧
 
     >
-    > 🚀测试服务器会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。The testing server will **track** the `frontier` development branch.
+    > 🚀测试服务器（http://public.agent-matrix.com:12311/）会**追踪**`frontier`开发分支，略微**超前**于`master`主分支。The testing server will **track** the `frontier` development branch.
     > 
     > ☁️本服务受益于[硅云](https://www.vpsor.cn/?userCode=yh25286/)的赞助。This service benefits from [Silicon Cloud](https://www.vpsor.cn/?userCode=yh25286/)'s sponsorship.
 
