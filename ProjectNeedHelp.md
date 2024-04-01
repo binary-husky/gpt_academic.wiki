@@ -7,7 +7,7 @@
 
 ## 已经完成Merge，但需要进一步测试（以排除潜在BUG）的功能
 
-- [ ] Yi Model API的接入 https://github.com/binary-husky/gpt_academic/pull/1635
+- [x] Yi Model API的接入 https://github.com/binary-husky/gpt_academic/pull/1635
 - [ ] private_upload目录下进行文件鉴权 https://github.com/binary-husky/gpt_academic/pull/1596
 
 
