@@ -9,7 +9,6 @@
 
 - [x] VLLM的接入
 - [x] Yi Model API的接入 https://github.com/binary-husky/gpt_academic/pull/1635
-- [x] private_upload目录下进行文件鉴权 https://github.com/binary-husky/gpt_academic/pull/1596
 - [x] System Prompt持久留存
 
 ## 委托
@@ -20,6 +19,8 @@
 - [ ] Arxiv 翻译插件双文对比PDF中，交叉引用不能跳转的问题（当前委托人：无）
 - [ ] AutoGen插件Agent可视化（当前委托人：无）
 - [ ] AutoGen插件解决代码执行阶段的网络代理问题（当前委托人：无）
+- [ ] 用cookie存储当前用户选择的主体theme（当前委托人：无）
+
 
 ## 已在frontier分支
 
