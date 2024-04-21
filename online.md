@@ -1,6 +1,8 @@
 # GPT-Academic Online Services 🌐
 
-1. **Huggingface** 空间（需API KEY）: https://qingxu98-gpt-academic.hf.space/
+1. **Huggingface** 空间（需API KEY）和Academic.ChatWithPaper: 
+    - Huggingface空间: https://qingxu98-gpt-academic.hf.space/
+    - Academic.ChatWithPaper: https://academic.chatwithpaper.org
 
     >
     > ⚠️请您打开此页面后务必点击上方的“复制空间”（Duplicate Space）按钮！使用时，先在输入框填入API-KEY然后回车。Please make sure to click the "Duplicate Space" button after opening this page! https://huggingface.co/spaces/qingxu98/gpt-academic
