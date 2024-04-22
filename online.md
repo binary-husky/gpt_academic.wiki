@@ -1,6 +1,7 @@
 # GPT-Academic Online Services 🌐
 
 1. **Huggingface** 空间（需API KEY）和Academic.ChatWithPaper（合作关系）: 
+    - Huggingface Docker Space: https://qingxu98-gpt-academic-6b8f805.hf.space/
     - Huggingface空间: https://qingxu98-gpt-academic.hf.space/
     - Academic.ChatWithPaper: https://academic.chatwithpaper.org
 
