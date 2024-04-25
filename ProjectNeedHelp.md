@@ -1,4 +1,4 @@
-更新时间 2024-4-12
+更新时间 2024-4-26
 
 目前，项目的开发急需大家支援：
 
@@ -14,7 +14,7 @@
 ## 委托
 
 - [ ] gpt-4-turbo的图像输入接口兼容问题（当前委托人：无）
-- [ ] myscaledb\Pinecone\Elasticsearch\pgvector 等任意向量库的接入（当前委托人：无）
+- [x] myscaledb\Pinecone\Elasticsearch\pgvector 等任意向量库的接入（当前委托人：lby）
 - [ ] Arxiv 翻译插件，使用[LaTeXML](https://github.com/brucemiller/LaTeXML)，添加HTML输出功能（当前委托人：无）
 - [ ] Arxiv 翻译插件双文对比PDF中，交叉引用不能跳转的问题（当前委托人：无）
 - [ ] AutoGen插件Agent可视化（当前委托人：无）
