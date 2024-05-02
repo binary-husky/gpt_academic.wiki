@@ -11,6 +11,9 @@ Welcome to the gpt_academic wiki!
 
 ### 4 语音对话
 * [使用音频交互功能](https://github.com/binary-husky/gpt_academic/wiki/%E4%BD%BF%E7%94%A8%E9%9F%B3%E9%A2%91%E4%BA%A4%E4%BA%92%E5%8A%9F%E8%83%BD)
+* [使用语音合成&语音克隆（sovits）功能](https://github.com/binary-husky/gpt_academic/blob/master/docs/use_tts.md)
+
+
 
 ### 5 接入azure、接入第三方api、接入本地模型api、接入one-api
 * [接入微软Azure云服务](https://github.com/binary-husky/gpt_academic/wiki/%E6%8E%A5%E5%85%A5%E5%BE%AE%E8%BD%AFAzure%E4%BA%91%E6%9C%8D%E5%8A%A1)
