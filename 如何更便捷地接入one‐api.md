@@ -44,3 +44,10 @@ LLM_MODEL = "one-api-mixtral-8x7b(max_token=6666)"
 ```
 python main.py
 ```
+
+
+---
+
+另见：
+- [通过vllm接入更多大模型](https://github.com/binary-husky/gpt_academic/blob/master/docs/use_vllm.md)
+- [手动接入更多大模型](https://github.com/binary-husky/gpt_academic/blob/master/request_llms/README.md)
