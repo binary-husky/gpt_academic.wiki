@@ -83,7 +83,7 @@ CUSTOM_API_KEY_PATTERN = r"sess-[a-zA-Z0-9]{40}"
 API_URL_REDIRECT = {"https://api.openai.com/v1/chat/completions":"https://xxxx.yyyy.zzzz/v1/chat/completions"}
 ```
 
-### 2. 如果api-key不符合官方格式
+### 2. 如果api-key不符合官方格式（或者openai推出了新的密钥格式）
 解释：apikey不满足官方格式或azure格式
 
 ```python
