@@ -14,6 +14,15 @@
 1. 使用任意方法安装本项目
 2. 安装Texlive
 3. 确保pdflatex在PATH环境变量中（一般会第2步自动完成）
+4. 请想办法合法获取以下字体，并复制到Latex的字体目录`/usr/local/texlive/2023/texmf-dist/fonts/truetype`
+```
+MSYHBD.TTC  SIMLI.TTF  msyh.ttc simfang.ttf  simkai.ttf  SIMYOU.TTF  msyhbd.ttc  simhei.ttf   simsun.ttc
+```
+5. 使用`texhash`命令刷新字体，使第四步生效
+
+
+
+# 使用docker安装，且希望使用主机的Latex程序
 
 > 
 > 如果使用docker安装，且希望使用主机的Latex程序，请对额外LaTex目录进行正确映射，以no_local的docker-compose.yml为例
@@ -39,10 +48,3 @@
 >     command: >
 >       bash -c "python3 -u main.py"
 > ```
-
-
-4. 请想办法合法获取以下字体，并复制到Latex的字体目录`/usr/local/texlive/2023/texmf-dist/fonts/truetype`
-```
-MSYHBD.TTC  SIMLI.TTF  msyh.ttc simfang.ttf  simkai.ttf  SIMYOU.TTF  msyhbd.ttc  simhei.ttf   simsun.ttc
-```
-5. 使用`texhash`命令刷新字体，使第四步生效
