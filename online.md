@@ -18,7 +18,7 @@
 
 ---
 
-2. 当您不方便在自己的工作站或服务器上部署本项目时，亦可通过使用我们的**官方订阅服务**的方式，支持项目的开发与维护💻：https://auth.gpt-academic.top/ 。 If it is inconvenient for you to deploy the project on your own workstation or server, you can also support the development and maintenance of the project by using our **official paid service** 💻
+2. 当您不方便在自己的工作站或服务器上部署本项目时，亦可通过使用我们的**官方订阅服务**的方式，支持项目的开发与维护💻：https://auth.gpt-academic.top/ 。[杭州备用地址](https://auth.cdn.agent-matrix.com/)。 If it is inconvenient for you to deploy the project on your own workstation or server, you can also support the development and maintenance of the project by using our **official paid service** 💻
 
     >
     > 🛸提供**GPT4，GLM4，GPT4V**和阿里云实时语音服务。Provides GPT4, GPT4V, and Alibaba Cloud real-time voice services.
