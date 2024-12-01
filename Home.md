@@ -22,7 +22,7 @@ Welcome to the gpt_academic wiki!
 * [适配RWKV Runner](https://github.com/binary-husky/gpt_academic/wiki/%E9%80%82%E9%85%8DRWKV-Runner)
 * [更简单的one-api接入方法](https://github.com/binary-husky/gpt_academic/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E4%BE%BF%E6%8D%B7%E5%9C%B0%E6%8E%A5%E5%85%A5one%E2%80%90api)
 * [更简单的vllm接入方法](https://github.com/binary-husky/gpt_academic/blob/master/docs/use_vllm.md)
-* [更简单的ollama接入方法](https://github.com/binary-husky/gpt_academic/blob/master/docs/use_ollama.md)
+* [更简单的ollama接入方法](https://github.com/binary-husky/gpt_academic/wiki/%E4%BD%BF%E7%94%A8Ollama%E8%BF%90%E8%A1%8C%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B)
 
 
 ### 6 项目开发&开发者
