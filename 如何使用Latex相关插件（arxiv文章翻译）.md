@@ -19,8 +19,7 @@
 MSYHBD.TTC  SIMLI.TTF  msyh.ttc simfang.ttf  simkai.ttf  SIMYOU.TTF  msyhbd.ttc  simhei.ttf   simsun.ttc
 ```
 5. 使用`texhash`命令刷新字体，使第4步生效
-6. 【使用xelatex请执行】将上述字体复制到`/usr/share/fonts/truetype/`
-7. 【使用xelatex请执行】使用`fc-cache -fv`命令刷新字体，使第6步生效
+6. 【使用xelatex请执行】使用`fc-cache -fv /usr/local/texlive/2023/texmf-dist/fonts/truetype`命令刷新字体，使第4步生效
 
 # 使用docker安装，且希望使用主机的Latex程序
 
